@@ -6,6 +6,11 @@ karsaLOKA adalah konsep media sosial hunian: ruang ngobrol informal bergaya Thre
 
 > **Status:** prototipe konsep (satu file HTML). Seluruh data, angka, dan hasil kredit di dalamnya adalah contoh, bukan data nyata.
 
+## Tim pengembang
+
+- **Galuh Kresnadian Tedjawinata**, Dosen Program Studi Arsitektur, Universitas Katolik Parahyangan (UNPAR)
+- **Andrew William**, Mahasiswa Program Studi Arsitektur, Universitas Katolik Parahyangan (UNPAR)
+
 ## Latar belakang
 
 Portal properti umumnya hanya memajang brosur bangunan. Calon pembeli mencari sendirian dan mengirim berkas berulang, developer mengeluarkan biaya iklan untuk peminat yang belum tentu siap, dan komunitas yang punya niat tinggal bersama tidak memiliki wadah. karsaLOKA membalik alurnya: pengguna membangun profil dan komunitas lebih dulu, lalu developer mendekati mereka.
@@ -22,9 +27,11 @@ Portal properti umumnya hanya memajang brosur bangunan. Calon pembeli mencari se
 **Mode Pengguna**
 - Linimasa dengan kiriman, tag gaya hidup, like, repost, dan balasan
 - Komunitas: jelajah dan gabung ke grup
-- Skor Kredit: simulasi alur persetujuan dan pembacaan kesiapan kredit
-- Deal Room: tahapan kesepakatan dan chat dengan pendampingan AI
-- Profil dan **Paspor Hunian** dua lapis: profil publik dan brankas terenkripsi
+- Skor Kredit: estimasi instan (plafon, cicilan nyaman, status layak KPR) yang berubah saat slider digeser, plus simulasi pengecekan dengan persetujuan pengguna
+- Deal Room: dibuka dengan satu penawaran aktif dari developer mitra BTN (kecocokan, estimasi cicilan KPR BTN, tombol Terima & Buka Akses Brankas), tahapan kesepakatan, dan chat dengan pendampingan AI
+- Profil dan **Paspor Hunian** dua lapis: profil publik dan brankas terenkripsi, verifikasi otomatis via e-KYC / Open Banking (simulasi), dan pengajuan Pre-Approved KPR BTN
+- Tabungan DP: pelacak progres DP berbasis Tabungan BTN
+- Halaman grup patungan lahan: simulasi KPR Kolektif / Koperasi BTN
 
 **Mode Developer** (tema gelap)
 - Dasbor analitik: probabilitas deal per komunitas dengan interval kepercayaan, corong konversi, distribusi unit terserap, tren permintaan beserta proyeksi, faktor penentu probabilitas, dan peta panas permintaan
@@ -35,6 +42,16 @@ Portal properti umumnya hanya memajang brosur bangunan. Calon pembeli mencari se
 **AI Agent**
 - Pembaca algoritma pengguna, komunitas, dan developer, serta pendamping proses deal
 - Tombol chat mengambang yang jawabannya menyesuaikan mode dan data yang sedang tampil
+
+## Integrasi ekosistem BTN (konsep)
+
+karsaLOKA dirancang menyatu dengan ekosistem KPR BTN sebagai mitra pembiayaan utama:
+
+- **Pre-Approved KPR BTN:** setelah brankas terenkripsi lengkap (KTP, NPWP, slip penghasilan, skor kredit) dan pengguna mengizinkan akses bank, pengguna dapat mengajukan pra-persetujuan. Developer hanya melihat status "Pre-Approved BTN" beserta jumlah anggota per komunitas, tanpa dokumen pribadi.
+- **Pelacak Tabungan DP berbasis Tabungan BTN:** progres DP terbaca otomatis dan tampil sebagai sinyal komitmen (persentase, bukan saldo), lengkap dengan proyeksi waktu mencapai target.
+- **KPR Kolektif / Koperasi BTN:** untuk kelompok patungan lahan, misalnya Patungan Lahan Lembang. Anggota membentuk koperasi, lalu proyek dibiayai bersama. Prototipe menyediakan simulasi plafon, DP, dan cicilan per anggota.
+
+Seluruh angka (plafon, bunga contoh 7,5%/tahun, tenor) adalah simulasi. Ini konsep untuk BTN Housingpreneur 2026 dan bukan produk resmi PT Bank Tabungan Negara.
 
 ## Privasi dan data
 
@@ -51,7 +68,7 @@ Rancangan mengacu pada UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi.
 
 - Gratis bagi pengguna dan komunitas agar pertumbuhan viral
 - Langganan dasbor developer
-- Komisi atas deal yang terkonversi
+- Komisi atas deal yang terkonversi, termasuk rujukan KPR BTN
 - Layanan fase hunian bersama (legalitas kelompok, notaris digital, kurasi lahan)
 
 ## Strategi exit
@@ -70,11 +87,6 @@ Data bersifat sementara dan kembali ke awal saat halaman dimuat ulang.
 - Angka probabilitas berasal dari model contoh (regresi logistik sederhana dan distribusi binomial), bukan data pasar nyata.
 - AI Agent pada prototipe berbasis aturan, bukan model bahasa sungguhan.
 - Unggah berkas, verifikasi kredit, dan penawaran developer adalah simulasi.
-
-## Tim pengembang
-
-- **Galuh Kresnadian Tedjawinata**, Dosen Program Studi Arsitektur, Universitas Katolik Parahyangan (UNPAR)
-- **Andrew William**, Mahasiswa Program Studi Arsitektur, Universitas Katolik Parahyangan (UNPAR)
 
 ## Rujukan konsep
 

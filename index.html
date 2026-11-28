@@ -120,7 +120,7 @@ ul.clean{margin:8px 0 0 18px;font-size:.86rem;color:var(--ink2)}
 .stats{display:flex;gap:20px;margin:10px 0;font-size:.86rem}.stats b{font-size:1rem}
 .kv{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.86rem}.kv:last-child{border:0}.kv span:first-child{color:var(--mute)}
 .vault{background:var(--night);color:#fff;border-radius:18px;padding:16px;margin-top:12px}
-.vault h4{color:var(--gold);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+.vault h4{display:flex;gap:6px;align-items:center;color:var(--gold);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
 .vrow{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-bottom:1px solid #263644;font-size:.86rem}.vrow:last-of-type{border:0}
 .vrow .btn{background:#fff;color:var(--ink)}
 .lock{color:#9fb0bd;font-size:.78rem}.okk{color:#7fd4b6;font-size:.78rem;font-weight:600}
@@ -210,6 +210,37 @@ body.dev .fab{color:#04140d}
 @media(max-width:1020px){.brandrow{display:none}.brandfix{display:block}}
 @media(min-width:1021px){.right{padding-top:14px}}
 @media(max-width:700px){.brandfix{display:none}.mmark{display:block}.mtop{gap:10px}.mtop .logo{margin-right:auto}.fab{bottom:76px;right:14px;padding:12px 16px}.aip{right:0;left:0;bottom:0;width:auto;height:78vh;border-radius:20px 20px 0 0;max-height:none}}
+/* BTN + layout revisions */
+:root{--btn:#2563eb}body.dev{--btn:#6ea8ff}
+.bybtn{display:inline-flex;align-items:center;gap:4px;font-size:.64rem;font-weight:600;color:var(--ink2);border:1px solid var(--line);background:var(--card);border-radius:99px;padding:2px 9px;white-space:nowrap;line-height:1.5}
+.bybtn b{color:var(--btn);font-weight:800;letter-spacing:.07em}
+.btnbox{border:1px solid var(--line);border-left:4px solid #2563eb;border-radius:14px;padding:14px;margin-top:12px;background:var(--card)}
+.btnbox h4{display:flex;align-items:center;gap:8px;font-size:.92rem;margin-bottom:6px}
+.btag{background:#2563eb;color:#fff!important;font-size:.62rem;font-weight:800;letter-spacing:.08em;padding:2px 8px;border-radius:6px;display:inline-block}
+.chk{display:flex;gap:8px;align-items:center;font-size:.82rem;padding:3px 0;color:var(--mute)}.chk.ok{color:var(--ink)}
+.chk i{font-style:normal;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-size:.65rem;border:1.5px solid var(--line);flex:none}.chk.ok i{background:#2563eb;border-color:#2563eb;color:#fff}
+.btnside{margin:14px 4px 0;padding:12px;border:1px solid var(--line);border-left:4px solid #2563eb;border-radius:12px;font-size:.74rem;color:var(--ink2);background:var(--card)}
+.btnside b{display:block;color:var(--ink);font-size:.78rem;margin-bottom:4px}
+.big{font-size:1.4rem;font-weight:800;color:var(--ink)}
+.kgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.kgrid div{background:var(--sand);border-radius:10px;padding:10px;font-size:.72rem;color:var(--mute)}.kgrid b{display:block;font-size:.98rem;color:var(--ink)}
+.mlock{display:none;flex-direction:column;gap:3px;margin-right:auto;line-height:1}.mlock .n{font-weight:800;font-size:1rem}.mlock .n b{color:var(--clay)}
+.fab .ico{font-size:1.1rem}
+@media(min-width:1021px){.app{grid-template-columns:230px minmax(0,600px) 340px}body.dev .app{grid-template-columns:230px minmax(0,880px) 340px;max-width:1480px}.right{padding-bottom:90px}}
+@media(max-width:1020px){.fab{padding:0;width:54px;height:54px;justify-content:center}.fabtxt{display:none}.fab .ico{font-size:1.4rem}.head h2{padding-right:80px}.btnside{display:none}.brandfix{display:flex;align-items:center;gap:8px}}
+@media(max-width:700px){.center{padding-bottom:130px}.head h2{padding-right:18px}.mlock{display:flex}.brandfix{display:none}}
+/* revisi 2 */
+.svgi{vertical-align:-3px}.ic .svgi{display:block;margin:auto}
+.demotag{font-size:.55rem;font-weight:800;letter-spacing:.1em;background:var(--gold);color:#1a1200;border-radius:5px;padding:2px 6px;line-height:1.5}
+.mrow{display:flex;gap:5px;align-items:center}
+.demolbl{display:flex;gap:6px;align-items:center;font-size:.66rem;color:var(--mute);margin:0 8px 6px}
+@media(max-width:1020px){.demolbl{display:none}}
+.mai{display:none;border:0;background:var(--clay);color:#fff;width:34px;height:34px;border-radius:10px;place-items:center;padding:0}
+body.dev .mai{color:#04140d}
+.tabs button{white-space:nowrap}
+@media(min-width:701px) and (max-width:1020px){.left .mode{display:flex;flex-direction:column;margin:0 4px 10px}.left .mode::before{display:none}.left .mode button{font-size:0;padding:8px 0}.left .mode button::after{content:attr(data-i);font-size:.78rem}}
+@media(max-width:700px){.fab{display:none!important}.mai{display:grid}.tabs button{font-size:.8rem;padding:12px 4px}.mtop .mode button{padding:6px 10px;font-size:.72rem}.mtop{gap:8px}}
+.brandfix .bybtn,.brandfix{text-decoration:none}
+@media(max-width:1020px){.me>div{display:none}}
 /* bottom nav */
 .bnav{display:none}
 .mtop{display:none}
@@ -229,21 +260,23 @@ body.dev .fab{color:#04140d}
 </style>
 </head>
 <body>
-<div class="mtop"><div class="logo">karsa<b>LOKA</b></div><div class="mode" id="mmode"></div><span class="mmark"><svg viewBox="0 0 48 48" width="32" height="32" aria-label="karsaLOKA"><rect width="48" height="48" rx="13" fill="var(--clay)"/><path d="M11 25 24 13l13 12" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 24v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3V24" fill="#fff"/><circle cx="21" cy="30" r="1.9" fill="var(--clay)"/><circle cx="27" cy="30" r="1.9" fill="var(--clay)"/></svg></span></div>
-<a class="brandfix" href="#" onclick="go('home');return false"><svg viewBox="0 0 48 48" width="38" height="38" aria-label="karsaLOKA"><rect width="48" height="48" rx="13" fill="var(--clay)"/><path d="M11 25 24 13l13 12" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 24v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3V24" fill="#fff"/><circle cx="21" cy="30" r="1.9" fill="var(--clay)"/><circle cx="27" cy="30" r="1.9" fill="var(--clay)"/></svg></a>
+<div class="mtop"><div class="mlock"><span class="n">karsa<b>LOKA</b></span><span class="mrow"><span class="bybtn">by <b>BTN</b></span><span class="demotag">DEMO</span></span></div><div class="mode" id="mmode"></div><button class="mai" onclick="aiToggle(true)" aria-label="Tanya AI Agent"></button><span class="mmark"><svg viewBox="0 0 48 48" width="32" height="32" aria-label="karsaLOKA"><rect width="48" height="48" rx="13" fill="var(--clay)"/><path d="M11 25 24 13l13 12" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 24v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3V24" fill="#fff"/><circle cx="21" cy="30" r="1.9" fill="var(--clay)"/><circle cx="27" cy="30" r="1.9" fill="var(--clay)"/></svg></span></div>
+<a class="brandfix" href="#" onclick="go('home');return false"><svg viewBox="0 0 48 48" width="38" height="38" aria-label="karsaLOKA"><rect width="48" height="48" rx="13" fill="var(--clay)"/><path d="M11 25 24 13l13 12" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 24v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3V24" fill="#fff"/><circle cx="21" cy="30" r="1.9" fill="var(--clay)"/><circle cx="27" cy="30" r="1.9" fill="var(--clay)"/></svg><span class="bybtn">by <b>BTN</b></span></a>
 <div class="app">
   <aside class="left">
     <div class="logo">karsa<b>LOKA</b></div>
+    <div class="demolbl"><span class="demotag">DEMO</span> ganti peran untuk melihat tampilan</div>
     <div class="mode" id="dmode"></div>
     <div class="nav" id="nav"></div>
     <button class="postbtn" id="gopost">Tulis kiriman</button>
+    <div class="btnside" id="btnside"></div>
     <div class="me" id="me"></div>
   </aside>
   <main class="center" id="center"></main>
   <aside class="right" id="right"></aside>
 </div>
 <nav class="bnav" id="bnav"></nav>
-<button class="fab" id="fab" onclick="aiToggle(true)"><span style="font-size:1.1rem">✦</span> Tanya AI Agent</button>
+<button class="fab" id="fab" onclick="aiToggle(true)" aria-label="Tanya AI Agent"><span class="ico"></span><span class="fabtxt">Tanya AI Agent</span></button>
 <section class="aip" id="aip"><div class="aihead"><span class="dot"></span><div><b>AI Agent karsaLOKA</b><div class="mini" id="aisub"></div></div><button onclick="aiToggle(false)" aria-label="Tutup">×</button></div>
 <div class="aimsgs" id="aimsgs"></div><div class="aichips" id="aichips"></div>
 <div class="aiin"><input id="aiq" placeholder="Tanya apa saja..." onkeydown="if(event.key==='Enter')aiSend()"><button class="btn sm" onclick="aiSend()">Kirim</button></div></section>
@@ -255,36 +288,40 @@ const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&qu
 const ini=n=>n.split(' ').map(x=>x[0]).slice(0,2).join('');
 const av=(n,c=0,s='')=>`<div class="av ${s}" style="background:${COL[c%6]}">${ini(n)}</div>`;
 
-const S={mode:'user',page:'home',tab:'foryou',gid:null,dealStep:0,
+const IC={home:'<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/>',users:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',shield:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>',deal:'<path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/>',user:'<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',info:'<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>',dash:'<path d="M3 3v18h18"/><path d="M7 16V9"/><path d="M12 16V5"/><path d="M17 16v-4"/>',pool:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/>',landmark:'<path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M12 2 3 7h18z"/>',lock:'<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',spark:'<path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/>'};
+function ic(n,sz=22){return `<svg class="svgi" viewBox="0 0 24 24" width="${sz}" height="${sz}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n]}</svg>`}
+document.querySelectorAll('.ico').forEach(e=>e.innerHTML=ic('spark',22));document.querySelectorAll('.mai').forEach(e=>e.innerHTML=ic('spark',18));
+const S={mode:'user',page:'home',tab:'foryou',gid:null,dealStep:1,
  joined:new Set(['g1']),sel:new Set(['WFH']),
  chat:[{w:'other',n:'Griya Asri',t:'Halo komunitas Cibiru Hijau! Kami tertarik dengan profil kalian.'}],
  groups:[
-  {id:'g1',bm:4.5,n:'Cibiru Hijau',m:14,c:'Bandung',d:'Klaster hijau yang tenang, ramah WFH dan hewan peliharaan.',s:91,r:84,b:'Rp 4–5 jt/bln',tg:['WFH','Pet-friendly','Taman']},
-  {id:'g2',bm:3.5,n:'Patungan Lahan Lembang',m:9,c:'Bandung',d:'Patungan beli lahan 400 m² untuk 4 unit hunian bersama.',s:78,r:71,b:'Rp 3–4 jt/bln',tg:['Hunian bersama','Lahan']},
-  {id:'g3',bm:4,n:'Dari Kontrakan ke Rumah',m:32,c:'Jabodetabek',d:'Pekerja muda Bekasi–Depok yang ingin lepas dari kontrakan.',s:84,r:79,b:'Rp 3–5 jt/bln',tg:['Pekerja muda','KPR pertama']},
-  {id:'g4',bm:5,n:'Freelancer Punya Rumah',m:21,c:'Jabodetabek',d:'Belajar siapkan syarat KPR untuk penghasilan tidak tetap.',s:69,r:58,b:'Rp 4–6 jt/bln',tg:['Freelance','Tips KPR']}],
+  {id:'g1',pre:6,bm:4.5,n:'Cibiru Hijau',m:14,c:'Bandung',d:'Klaster hijau yang tenang, ramah WFH dan hewan peliharaan.',s:91,r:84,b:'Rp 4–5 jt/bln',tg:['WFH','Pet-friendly','Taman']},
+  {id:'g2',pre:3,bm:3.5,n:'Patungan Lahan Lembang',m:9,c:'Bandung',d:'Patungan beli lahan 400 m² untuk 4 unit hunian bersama.',s:78,r:71,b:'Rp 3–4 jt/bln',kol:1,tg:['Hunian bersama','Lahan','KPR Kolektif BTN']},
+  {id:'g3',pre:11,bm:4,n:'Dari Kontrakan ke Rumah',m:32,c:'Jabodetabek',d:'Pekerja muda Bekasi–Depok yang ingin lepas dari kontrakan.',s:84,r:79,b:'Rp 3–5 jt/bln',tg:['Pekerja muda','KPR pertama']},
+  {id:'g4',pre:2,bm:5,n:'Freelancer Punya Rumah',m:21,c:'Jabodetabek',d:'Belajar siapkan syarat KPR untuk penghasilan tidak tetap.',s:69,r:58,b:'Rp 4–6 jt/bln',tg:['Freelance','Tips KPR']}],
  posts:[
   {id:1,k:'dev',n:'Griya Asri',h:'@griyaasri',time:'12m',t:'Kami buka konsultasi untuk komunitas 10+ orang di Bandung Timur. Siapkan profil kelompok kalian, kami lihat kecocokan kawasannya.',tg:['Developer','Bandung'],l:18,rp:4,rep:[]},
   {id:2,k:'user',n:'Rian Pratama',h:'@rian',time:'34m',t:'Cari klaster tenang di Bandung Timur yang ramah WFH dan boleh pelihara kucing. Cicilan target 4–5 jt. Ada yang sefrekuensi?',tg:['WFH','Pet-friendly'],l:24,rp:2,rep:[{n:'Sinta Maharani',t:'Aku juga! Gabung Cibiru Hijau yuk.'}]},
   {id:3,k:'user',n:'Sinta Maharani',h:'@sinta',time:'1j',t:'Capek ngontrak. Kalau kita patungan beli lahan 400 m² lalu bangun 4 unit, mungkin nggak ya? 🏡',tg:['Hunian bersama'],l:41,rp:9,rep:[]},
   {id:4,k:'user',n:'Dimas Anggara',h:'@dimas',time:'2j',t:'Tips buat yang freelance: catat pemasukan 12 bulan terakhir. Itu modal utama kalau mau ajukan KPR nanti.',tg:['Tips KPR','Freelance'],l:67,rp:21,rep:[]},
   {id:5,k:'dev',n:'Nusa Bangun',h:'@nusabangun',time:'3j',t:'Survei kecil: kalian lebih butuh ruang kerja bersama atau taman bermain anak di klaster? Jawab di balasan ya.',tg:['Developer','Survei'],l:33,rp:6,rep:[]}],
- myid:100,ptab:'posts',edit:false,
- prof:{name:'Andi Pratama',age:27,job:'Desainer grafis (freelance)',city:'Bandung',bio:'Pekerja remote yang ingin punya rumah tenang dengan taman kecil dan teman kucing.',bmin:4,bmax:5,tags:['WFH','Pet-friendly'],cap:null,kol:null,vault:{ktp:false,npwp:false,slip:false,slik:false},bank:false},
+ myid:100,ptab:'posts',edit:false,dp:{linked:true,target:100,saved:75,monthly:3,hist:[48,54,60,66,71,75]},kol:{harga:1600,n:9,fin:70,applied:false,step:0},
+ prof:{name:'Andi Pratama',age:27,job:'Desainer grafis (freelance)',city:'Bandung',bio:'Pekerja remote yang ingin punya rumah tenang dengan taman kecil dan teman kucing.',bmin:4,bmax:5,tags:['WFH','Pet-friendly'],cap:null,kol:null,pre:0,plaf:0,vault:{ktp:false,npwp:false,slip:false,slik:false},bank:false},
  dev:{name:'Griya Asri',bio:'Pengembang klaster hunian hijau di Bandung Timur dan Bandung Barat sejak 2016.',minM:10,minR:70,proj:['Klaster Cibiru Hijau (14 unit)','Griya Asri Lembang (6 unit)'],cic:4.5},dg:'g1',T:6};
-const USERNAV=[['home','🏠','Beranda'],['groups','👥','Komunitas'],['credit','🛡️','Skor Kredit'],['deal','🤝','Deal Room'],['profile','👤','Profil'],['about','ℹ️','Tentang']];
-const DEVNAV=[['dash','📈','Dasbor'],['home','🏠','Beranda'],['pool','📊','Kolam'],['deal','🤝','Deal Room'],['profile','👤','Profil'],['about','ℹ️','Tentang']];
+const USERNAV=[['home','home','Beranda'],['groups','users','Komunitas'],['credit','shield','Skor Kredit'],['deal','deal','Deal Room'],['profile','user','Profil'],['about','info','Tentang']];
+const DEVNAV=[['dash','dash','Dasbor'],['home','home','Beranda'],['pool','pool','Kolam'],['deal','deal','Deal Room'],['profile','user','Profil'],['about','info','Tentang']];
 
 function go(p,gid){S.edit=false;S.page=p;if(gid)S.gid=gid;render();window.scrollTo(0,0)}
 function setMode(m){if(S.ai.open)setTimeout(renderAI,0);S.edit=false;S.mode=m;document.body.classList.toggle('dev',m==='dev');S.page=m==='dev'?'dash':'home';render()}
 
-function modeBtns(){return ['user','dev'].map(m=>`<button class="${S.mode===m?'on':''}" onclick="setMode('${m}')">${m==='user'?'Pengguna':'Developer'}</button>`).join('')}
+function modeBtns(){return ['user','dev'].map(m=>`<button class="${S.mode===m?'on':''}" data-i="${m==='user'?'P':'D'}" onclick="setMode('${m}')">${m==='user'?'Pengguna':'Developer'}</button>`).join('')}
 
 function renderChrome(){
+  $('#btnside').innerHTML=S.mode==='dev'?'<b>'+ic('landmark',14)+' Ekosistem KPR BTN</b>Lihat anggota <b style="display:inline;color:var(--btn)">Pre-Approved BTN</b> per komunitas. Akad KPR berjalan lewat BTN.':'<b>'+ic('landmark',14)+' Ekosistem KPR BTN</b>Pre-Approved KPR, Tabungan DP, dan KPR Kolektif / Koperasi BTN terhubung ke profil dan komunitasmu.';
   const nv=S.mode==='user'?USERNAV:DEVNAV;
   $('#dmode').innerHTML=$('#mmode').innerHTML=modeBtns();
-  $('#nav').innerHTML=nv.map(([k,i,l])=>`<button class="${S.page===k||(S.page==='group'&&k===(S.mode==='user'?'groups':'pool'))?'on':''}" onclick="go('${k}')"><span class="ic">${i}</span><span class="l">${l}</span>${k==='deal'&&S.dealStep>0&&S.dealStep<5?'<span class="badge">1</span>':''}</button>`).join('');
-  $('#bnav').innerHTML=nv.filter(x=>x[0]!=='about').map(([k,i,l])=>`<button class="${S.page===k?'on':''}" onclick="go('${k}')"><span class="ic">${i}</span>${l}</button>`).join('');
+  $('#nav').innerHTML=nv.map(([k,i,l])=>`<button class="${S.page===k||(S.page==='group'&&k===(S.mode==='user'?'groups':'pool'))?'on':''}" onclick="go('${k}')"><span class="ic">${ic(i)}</span><span class="l">${l}</span>${k==='deal'&&S.dealStep>0&&S.dealStep<5?'<span class="badge">1</span>':''}</button>`).join('');
+  $('#bnav').innerHTML=nv.filter(x=>x[0]!=='about').map(([k,i,l])=>`<button class="${S.page===k?'on':''}" onclick="go('${k}')"><span class="ic">${ic(i)}</span>${l}</button>`).join('');
   $('#me').style.cursor='pointer';$('#me').onclick=()=>go('profile');
   $('#me').innerHTML=S.mode==='user'?`${av(S.prof.name,0,'s')}<div><div style="font-weight:600;font-size:.86rem">${esc(S.prof.name)}</div><div class="mini">Profil publik · ${esc(S.prof.city)}</div></div>`:`${av('Griya Asri',1,'s')}<div><div style="font-weight:600;font-size:.86rem">Griya Asri<span class="ver">✓</span></div><div class="mini">Developer terverifikasi</div></div>`;
 }
@@ -323,9 +360,9 @@ function groupCard(g,devm){
   return `<div class="gcard"><div class="between"><div><h3>${g.n}</h3><div class="mini">${g.c} · ${g.m+(j&&g.id!=='g1'?1:0)} anggota</div></div><span class="tag g">AI ${g.s}</span></div>
    <p style="font-size:.88rem;margin:8px 0;color:var(--ink2)">${g.d}</p>
    <div>${g.tg.map(t=>`<span class="tag">${t}</span>`).join('')}<span class="tag c">${g.b}</span></div>
-   ${devm?(()=>{const m=model(g);return `<div class="between" style="margin-top:8px"><span class="mini">Probabilitas deal (CI 95%: ${pc(m.lo)}–${pc(m.hi)}%)</span><span class="pring" style="color:${probColor(m.p)}">${pc(m.p)}%</span></div><div class="meter"><i style="width:${pc(m.p)}%;background:${probColor(m.p)}"></i></div><div class="mini">Kesiapan kredit kolektif ${g.r}%</div>`})():''}
+   ${devm?(()=>{const m=model(g);return `<div class="between" style="margin-top:8px"><span class="mini">Peluang akad (rentang 95%: ${pc(m.lo)}–${pc(m.hi)}%)</span><span class="pring" style="color:${probColor(m.p)}">${pc(m.p)}%</span></div><div class="meter"><i style="width:${pc(m.p)}%;background:${probColor(m.p)}"></i></div><div class="mini">Kesiapan kredit kolektif ${g.r}% · <b style="color:var(--btn)">${g.pre}</b> anggota Pre-Approved BTN</div>`})():''}
    <div class="row" style="margin-top:10px"><button class="btn out sm" onclick="go('group','${g.id}')">Buka</button>
-   ${devm?`<button class="btn out sm" onclick="S.dg='${g.id}';go('dash')">Analitik</button><button class="btn sm" onclick="offer('${g.id}')">Kirim penawaran</button>`:`<button class="btn sm ${j?'ok':''}" onclick="join('${g.id}')">${j?'Tergabung ✓':'Gabung'}</button>`}</div></div>`;
+   ${devm?`<button class="btn out sm" onclick="S.dg='${g.id}';go('dash')">Analitik</button><button class="btn sm" onclick="offer('${g.id}')">Kirim penawaran klaster</button>`:`<button class="btn sm ${j?'ok':''}" onclick="join('${g.id}')">${j?'Tergabung ✓':'Gabung'}</button>`}</div></div>`;
 }
 function groups(){return `<div class="head"><h2>Komunitas</h2></div><div class="pad"><p class="mini" style="margin-bottom:12px">Cari kelompok yang cocok gaya hidup dan rentang cicilanmu.</p>${S.groups.map(g=>groupCard(g,false)).join('')}</div>`}
 function pool(){
@@ -338,28 +375,37 @@ function group(){
   const g=S.groups.find(x=>x.id===S.gid),dev=S.mode==='dev',j=S.joined.has(g.id);
   return `<div class="head"><h2><span style="cursor:pointer" onclick="go('${dev?'pool':'groups'}')">←</span>&nbsp; ${g.n}</h2></div>
   <div class="pad"><div class="cover"></div><div class="between"><div><h3 style="font-size:1.2rem">${g.n}</h3><div class="mini">${g.c} · ${g.m+(j&&g.id!=='g1'?1:0)} anggota</div></div>
-  ${dev?`<button class="btn" onclick="offer('${g.id}')">Kirim penawaran</button>`:`<button class="btn ${j?'ok':''}" onclick="join('${g.id}')">${j?'Tergabung ✓':'Gabung'}</button>`}</div>
+  ${dev?`<button class="btn" onclick="offer('${g.id}')">Kirim penawaran klaster</button>`:`<button class="btn ${j?'ok':''}" onclick="join('${g.id}')">${j?'Tergabung ✓':'Gabung'}</button>`}</div>
   <p style="margin:12px 0;font-size:.92rem;color:var(--ink2)">${g.d}</p>
   <div class="box ai"><h4>AI Agent · Ringkasan komunitas</h4><p>Kecocokan gaya hidup anggota ${g.s}%. ${dev?'Sebagian besar sepakat rentang cicilan '+g.b+'. Lokasi favorit konsisten di diskusi 2 minggu terakhir.':'Rentang cicilan kelompok '+g.b+'. Semakin banyak anggota terverifikasi, semakin kuat posisi tawar kelompok.'}</p>
   <div class="mini" style="margin-top:8px">Kesiapan kredit kolektif ${g.r}%</div><div class="meter"><i style="width:${g.r}%"></i></div></div>
-  ${dev?`<div class="cbox" style="margin-bottom:12px"><h4>Probabilitas deal: <span style="color:${probColor(model(g).p)}">${pc(model(g).p)}%</span></h4><div class="mini">Faktor penentu (kontribusi log-odds)</div>${factorsHTML(g)}</div>`:''}<h3 class="sec">Obrolan grup</h3>
+  ${dev?`<div class="cbox" style="margin-bottom:12px"><h4>Peluang akad: <span style="color:${probColor(model(g).p)}">${pc(model(g).p)}%</span></h4><div class="mini">Faktor penentu peluang akad</div>${factorsHTML(g)}<div class="mini" style="margin-top:6px"><b style="color:var(--btn)">${g.pre}</b> dari ${g.m} anggota berstatus Pre-Approved KPR BTN</div></div>`:''}${g.kol?kolBox(g,dev):''}<h3 class="sec">Obrolan grup</h3>
   ${S.posts.filter(p=>p.k==='user').slice(0,2).map(postHTML).join('')}</div>`;
 }
+function liveCredit(){const e=$('#live');if(!e)return;const i=+$('#inc').value,d=+$('#debt').value,dti=d/i,cap=Math.max(0,Math.round((i*.35-d)*10)/10),pl=cap*ann(.075,240),ok=dti<.35&&cap>0;
+  e.innerHTML=`<div class="btnbox" style="margin:0"><h4><span class="btag">BTN</span> Estimasi instan (simulasi)</h4><div class="kgrid"><div>Estimasi plafon KPR BTN<b>Rp ${Math.round(pl)} jt</b></div><div>Cicilan nyaman<b>Rp ${cap} jt/bln</b></div></div><div class="chk ${ok?'ok':''}" style="margin-top:8px"><i>${ok?'✓':'!'}</i>Status: ${ok?'Layak KPR':'Perlu perbaikan rasio cicilan'}</div><div class="mini">Berubah otomatis saat slider digeser. Hasil terverifikasi lewat tombol di bawah. Tenor 20 th, bunga contoh 7,5%/th.</div></div>`}
 function credit(){
   return `<div class="head"><h2>Skor Kredit</h2></div><div class="pad">
   <p class="mini" style="margin-bottom:16px">Simulasi alur cek kesiapan kredit. Pada produk nyata, data diambil lewat jalur resmi (mitra berizin ke SLIK OJK) dengan persetujuanmu.</p>
-  <div class="field"><label>Penghasilan bulanan <span id="iv">Rp 9 jt</span></label><input type="range" id="inc" min="3" max="30" value="9" oninput="$('#iv').textContent='Rp '+this.value+' jt'"></div>
-  <div class="field"><label>Cicilan berjalan <span id="dv">Rp 1 jt</span></label><input type="range" id="debt" min="0" max="10" value="1" oninput="$('#dv').textContent='Rp '+this.value+' jt'"></div>
-  <div class="field"><label>Status pekerjaan</label><select id="job"><option>Karyawan tetap</option><option>Freelance / informal</option><option>Wirausaha</option></select></div>
+  <div class="field"><label>Penghasilan bulanan <span id="iv">Rp 9 jt</span></label><input type="range" id="inc" min="3" max="30" value="9" oninput="$('#iv').textContent='Rp '+this.value+' jt';liveCredit()"></div>
+  <div class="field"><label>Cicilan berjalan <span id="dv">Rp 1 jt</span></label><input type="range" id="debt" min="0" max="10" value="1" oninput="$('#dv').textContent='Rp '+this.value+' jt';liveCredit()"></div>
+  <div class="field"><label>Status pekerjaan</label><select id="job" onchange="liveCredit()"><option>Freelance / pekerja mandiri</option><option>Karyawan tetap</option><option>Wirausaha</option></select></div>
+  <div id="live" style="margin-bottom:14px"></div>
   <label style="display:flex;gap:10px;font-size:.84rem;margin-bottom:14px"><input type="checkbox" id="cons"> Saya menyetujui pengecekan data kredit saya, hanya untuk pengajuan hunian.</label>
   <button class="btn" onclick="chk()">Jalankan cek</button><div id="cr"></div></div>`;
 }
-const STEPS=['Komunitas menyatakan minat','Developer mengirim penawaran','Anggota menyetujui & verifikasi kredit','Negosiasi dengan pendampingan AI','Akad / kesepakatan'];
+const STEPS=['Komunitas menyatakan minat','Developer mengirim penawaran','Anggota menyetujui & Pre-Approved KPR BTN','Negosiasi dengan pendampingan AI','Akad KPR BTN / kesepakatan'];
+function offerCard(){if(S.dealStep>1)return '';const dev=S.mode==='dev';
+  return `<div class="btnbox" style="margin-top:0;margin-bottom:12px"><div class="between"><h4><span class="btag">BTN</span> Penawaran masuk${dev?' (terkirim)':''}</h4><span class="tag g">Cocok 91%</span></div>
+  <div style="font-weight:700;font-size:1rem">Klaster Hijau Cibiru · Griya Asri</div><div class="mini" style="margin:2px 0 8px">Mitra BTN · 14 unit · Rp 780–950 jt</div>
+  <div class="kgrid"><div>Estimasi cicilan KPR BTN<b>Rp 4,3 jt/bln</b></div><div>Pra-screening<b>Layak KPR (simulasi)</b></div></div>
+  ${dev?'<div class="mini" style="margin-top:8px">Menunggu persetujuan komunitas Cibiru Hijau.</div>':'<div class="row" style="margin-top:10px"><button class="btn" onclick="acceptOffer()">Terima &amp; Buka Akses Brankas</button><button class="btn out sm" onclick="toast(\'Penawaran disimpan\')">Nanti dulu</button></div><div class="mini" style="margin-top:6px">Brankas hanya terbuka untuk BTN saat akad. Developer hanya menerima status.</div>'}</div>`}
+function acceptOffer(){S.prof.bank=true;S.dealStep=Math.max(S.dealStep,2);toast('Akses brankas dibuka untuk BTN (simulasi)');render()}
 function deal(){
-  if(S.dealStep===0)return `<div class="head"><h2>Deal Room</h2></div><div class="pad"><div class="gcard" style="text-align:center;padding:36px 16px"><div style="font-size:2rem">🤝</div><h3 style="margin:6px 0">Belum ada deal aktif</h3><p class="mini" style="margin-bottom:12px">${S.mode==='dev'?'Kirim penawaran ke komunitas dari tab Kolam.':'Deal room muncul saat developer mengirim penawaran ke komunitasmu.'}</p><button class="btn" onclick="${S.mode==='dev'?"go('pool')":"offer('g1')"}">${S.mode==='dev'?'Buka Kolam':'Simulasikan penawaran masuk'}</button></div></div>`;
+  if(S.dealStep===0)return `<div class="head"><h2>Deal Room</h2></div><div class="pad"><div class="gcard" style="text-align:center;padding:36px 16px"><div style="color:var(--mute);margin-bottom:4px">${ic('deal',36)}</div><h3 style="margin:6px 0">Belum ada deal aktif</h3><p class="mini" style="margin-bottom:12px">${S.mode==='dev'?'Kirim penawaran ke komunitas dari tab Kolam.':'Deal room muncul saat developer mengirim penawaran ke komunitasmu.'}</p><button class="btn" onclick="${S.mode==='dev'?"go('pool')":"offer('g1')"}">${S.mode==='dev'?'Buka Kolam':'Simulasikan penawaran masuk'}</button></div></div>`;
   return `<div class="head"><h2>Deal Room · Cibiru Hijau × Griya Asri</h2></div><div class="pad">
-  <div class="box"><div class="mini" style="margin-bottom:6px">14 unit · Rp 780–950 jt · simulasi</div>${STEPS.map((s,i)=>`<div class="step ${i<S.dealStep?'done':i===S.dealStep?'now':''}"><i>${i<S.dealStep?'✓':i+1}</i>${s}</div>`).join('')}
-  <div class="row" style="margin-top:10px"><button class="btn sm" onclick="S.dealStep=Math.min(5,S.dealStep+1);render()" ${S.dealStep>=5?'disabled':''}>${S.dealStep>=5?'Selesai 🎉':'Lanjut tahap'}</button><button class="btn out sm" onclick="S.dealStep=0;render()">Tutup deal</button></div></div>
+  ${offerCard()}<div class="box"><div class="mini" style="margin-bottom:6px">14 unit · Rp 780–950 jt · simulasi</div>${STEPS.map((s,i)=>`<div class="step ${i<S.dealStep?'done':i===S.dealStep?'now':''}"><i>${i<S.dealStep?'✓':i+1}</i>${s}</div>`).join('')}
+  <div class="row" style="margin-top:10px"><button class="btn sm" onclick="S.dealStep=Math.min(5,S.dealStep+1);render()" ${S.dealStep>=5?'disabled':''}>${S.dealStep>=5?'Selesai ✓':'Lanjut tahap'}</button><button class="btn out sm" onclick="S.dealStep=0;render()">Tutup deal</button></div></div>
   <div class="chat" id="chat">${S.chat.map(m=>`<div class="msg ${m.w}"><small>${m.n||'Kamu'}</small>${esc(m.t)}</div>`).join('')}</div>
   <div class="chips" style="margin-bottom:8px">${['Minta jadwal survei lokasi','Usulkan harga tengah','Tanya skema DP'].map(t=>`<span class="chip" onclick="say('${t}')">${t}</span>`).join('')}</div>
   <div class="repbox"><input id="ci" placeholder="Tulis pesan..." onkeydown="if(event.key==='Enter')say()"><button class="btn sm" onclick="say()">Kirim</button></div></div>`;
@@ -367,16 +413,56 @@ function deal(){
 function about(){
   return `<div class="head"><h2>Tentang karsaLOKA</h2></div><div class="pad">
   <div class="box"><h4>Ide</h4><p style="font-size:.88rem;color:var(--ink2)">Ruang ngobrol informal untuk calon penghuni, komunitas, dan developer. Obrolan menjadi komitmen awal, lalu developer menilai apakah satu komunitas layak dibangunkan hunian bersama. AI Agent membaca algoritma ketiga pihak dan mendampingi proses deal.</p></div>
+  <div class="box" style="border-left:4px solid #2563eb"><h4><span class="btag">BTN</span> Integrasi ekosistem BTN</h4><ul class="clean"><li><b>Pre-Approved KPR BTN</b>: dari brankas terenkripsi, atas persetujuan pengguna</li><li><b>Pelacak Tabungan DP</b> berbasis Tabungan BTN</li><li><b>KPR Kolektif / Koperasi BTN</b> untuk kelompok patungan lahan, mis. Patungan Lahan Lembang</li></ul></div>
   <div class="box"><h4>Pendapatan</h4><ul class="clean"><li>Gratis untuk pengguna dan komunitas</li><li>Langganan dasbor developer</li><li>Komisi deal dan layanan fase hunian bersama</li></ul></div>
   <div class="box ai"><h4>Exit strategy</h4><p><b>Utama:</b> platform dijual ke pihak yang berminat (bank, developer, portal, proptech).<br><b>Cadangan:</b> AI Agent dan datanya dilisensikan atau dijual bila tidak ada peminat. Data yang dijual hanya yang teragregasi, anonim, dan sesuai persetujuan pengguna (UU PDP).</p></div>
-  <div class="note">Cek skor kredit nyata dilakukan lewat mitra berizin ke SLIK OJK dengan persetujuan pengguna, bukan koneksi langsung. Di prototipe ini hasilnya simulasi.</div></div>`;
+  <div class="note">Cek skor kredit nyata dilakukan lewat mitra berizin ke SLIK OJK dengan persetujuan pengguna, bukan koneksi langsung. Di prototipe ini hasilnya simulasi. Integrasi BTN adalah konsep untuk BTN Housingpreneur 2026, bukan produk resmi PT Bank Tabungan Negara.</div></div>`;
 }
 function rightPanel(){
   const dev=S.mode==='dev';
-  return `<div class="brandrow"><svg viewBox="0 0 48 48" width="34" height="34" aria-label="karsaLOKA"><rect width="48" height="48" rx="13" fill="var(--clay)"/><path d="M11 25 24 13l13 12" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 24v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3V24" fill="#fff"/><circle cx="21" cy="30" r="1.9" fill="var(--clay)"/><circle cx="27" cy="30" r="1.9" fill="var(--clay)"/></svg><span>karsa<b>LOKA</b></span></div>`+`<div class="box ai"><h4>AI Agent</h4><p>${dev?'Komunitas <b>Cibiru Hijau</b> paling siap: 14 anggota aktif, kesiapan kredit 84%, rentang harga seragam.':'Kamu punya kecocokan <b>'+Math.min(60+S.joined.size*10+S.sel.size*3,97)+'%</b> dengan klaster hijau Bandung Timur.'}</p><div class="meter"><i style="width:${dev?91:Math.min(60+S.joined.size*10+S.sel.size*3,97)}%"></i></div></div>
+  return `<div class="brandrow"><svg viewBox="0 0 48 48" width="34" height="34" aria-label="karsaLOKA"><rect width="48" height="48" rx="13" fill="var(--clay)"/><path d="M11 25 24 13l13 12" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 24v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3V24" fill="#fff"/><circle cx="21" cy="30" r="1.9" fill="var(--clay)"/><circle cx="27" cy="30" r="1.9" fill="var(--clay)"/></svg><span>karsa<b>LOKA</b></span><span class="bybtn">by <b>BTN</b></span></div>`+`<div class="box ai"><h4>AI Agent</h4><p>${dev?'Komunitas <b>Cibiru Hijau</b> paling siap: 14 anggota aktif, kesiapan kredit 84%, rentang harga seragam.':'Kamu punya kecocokan <b>'+Math.min(60+S.joined.size*10+S.sel.size*3,97)+'%</b> dengan klaster hijau Bandung Timur.'}</p><div class="meter"><i style="width:${dev?91:Math.min(60+S.joined.size*10+S.sel.size*3,97)}%"></i></div></div>${btnRight(dev)}
   <div class="box"><h4>Sedang ramai</h4>${['#WFH','#PetFriendly','#PatunganLahan','#TipsKPR','#DekatKRL'].map((t,i)=>`<div class="between" style="padding:6px 0"><span style="font-weight:600;font-size:.9rem">${t}</span><span class="mini">${120-i*18} kiriman</span></div>`).join('')}</div>
   <div class="box"><h4>${dev?'Komunitas teratas':'Komunitas untukmu'}</h4>${S.groups.slice(0,3).map(g=>`<div class="between" style="padding:7px 0"><div style="cursor:pointer" onclick="go('group','${g.id}')"><div style="font-weight:600;font-size:.88rem">${g.n}</div><div class="mini">${g.m} anggota · AI ${g.s}</div></div></div>`).join('')}</div>`;
 }
+function ann(r,n){const i=r/12;return (1-Math.pow(1+i,-n))/i}
+function autoKYC(){const p=S.prof,done=p.vault.ktp&&p.vault.npwp&&p.vault.slip&&p.cap!==null;
+  return done?'<div class="okk" style="margin:8px 0">Terverifikasi otomatis ✓</div>':`<button class="btn sm" style="margin:8px 0;background:#2563eb;color:#fff" onclick="autoVerify()">Verifikasi otomatis via e-KYC / Open Banking</button><div class="lock" style="margin-bottom:4px">atau unggah manual:</div>`}
+function autoVerify(){toast('Memverifikasi via e-KYC & Open Banking (simulasi)…');setTimeout(()=>{const p=S.prof;Object.assign(p.vault,{ktp:true,npwp:true,slip:true,slik:true});if(p.cap===null){p.cap=Math.max(0,Math.round((9*.35-1)*10)/10);p.kol=2}render();toast('Terverifikasi otomatis (simulasi)')},1100)}
+function dpMini(){const d=S.dp;if(!d.linked)return `<div class="btnbox" style="margin:0 0 12px"><h4><span class="btag">BTN</span> Target Tabungan DP</h4><button class="btn sm" onclick="S.ptab='dp';render()">Sambungkan Tabungan BTN</button></div>`;
+  const pct=Math.min(100,Math.round(d.saved/d.target*100));return `<div class="btnbox" style="margin:0 0 12px;cursor:pointer" onclick="S.ptab='dp';render()"><div class="between"><h4><span class="btag">BTN</span> Target Tabungan DP</h4><b>${pct}%</b></div><div class="meter"><i style="width:${pct}%;background:#2563eb"></i></div><div class="mini">Rp ${d.saved} jt dari Rp ${d.target} jt tercapai</div></div>`}
+function preBox(){const p=S.prof,ok=[['KTP',p.vault.ktp],['NPWP',p.vault.npwp],['Slip gaji / bukti penghasilan',p.vault.slip],['Cek skor kredit',p.cap!==null],['Izin BTN membaca brankas saat akad',p.bank]],all=ok.every(x=>x[1]);
+  let st='';
+  if(p.pre===2)st=`<div class="result" style="background:rgba(37,99,235,.1)"><b style="color:var(--btn)">Pre-Approved KPR BTN ✓ (simulasi)</b><br>Indikasi plafon: <span class="big">Rp ${Math.round(p.plaf)} jt</span><div class="mini" style="margin-top:4px">Hitungan contoh: cicilan maks. Rp ${p.cap} jt/bln, tenor 20 th, bunga contoh 7,5%/th. Angka resmi ditentukan BTN.</div></div>`;
+  else if(p.pre===1)st='<div class="note">Memproses pra-persetujuan di BTN (simulasi)…</div>';
+  return `<div class="btnbox"><h4><span class="btag">BTN</span> Pre-Approved KPR</h4><p class="mini" style="margin-bottom:8px">Lengkapi brankas, lalu ajukan pra-persetujuan. Developer hanya melihat status "Pre-Approved BTN", bukan dokumenmu.</p>${ok.map(([l,v])=>`<div class="chk ${v?'ok':''}"><i>${v?'✓':''}</i>${l}</div>`).join('')}${st}<div style="margin-top:10px"><button class="btn sm" ${all&&p.pre===0?'':'disabled'} onclick="applyPre()">${p.pre===2?'Sudah Pre-Approved':p.pre===1?'Memproses…':'Ajukan Pre-Approved KPR BTN'}</button></div></div>`}
+function applyPre(){const p=S.prof;p.pre=1;render();setTimeout(()=>{p.pre=2;p.plaf=p.cap*ann(.075,240);render();toast('Pre-Approved KPR BTN (simulasi)')},1300)}
+function linkDP(){if(!$('#dpc')||!$('#dpc').checked){toast('Centang persetujuan dulu');return}S.dp.linked=true;S.dp.saved=75;S.dp.hist=[48,54,60,66,71,75];render()}
+function setor(x){S.dp.saved+=x;S.dp.hist.push(S.dp.saved);render()}
+function dpBody(){const d=S.dp;
+  if(!d.linked)return `<div class="pad"><div class="btnbox" style="margin-top:0"><h4><span class="btag">BTN</span> Pelacak Tabungan DP</h4><p style="font-size:.88rem;color:var(--ink2);margin:6px 0 10px">Hubungkan Tabungan BTN agar progres DP terbaca otomatis dan tampil sebagai sinyal komitmen (hanya persentase, bukan saldo).</p><label style="display:flex;gap:8px;font-size:.82rem;margin-bottom:10px"><input type="checkbox" id="dpc"> Saya menyetujui karsaLOKA membaca saldo Tabungan BTN saya untuk pelacakan DP.</label><button class="btn" onclick="linkDP()">Sambungkan Tabungan BTN</button><div class="note">Simulasi. Pada produk nyata, koneksi lewat kanal resmi BTN dengan persetujuanmu.</div></div></div>`;
+  const pct=Math.min(100,Math.round(d.saved/d.target*100)),left=Math.max(0,d.target-d.saved),mo=left?Math.ceil(left/d.monthly):0,W=520,H=130,mx=Math.max(d.target,...d.hist),Y=v=>H-20-(v/mx)*(H-34),pts=d.hist.map((v,i)=>[30+i*(W-40)/Math.max(d.hist.length-1,1),Y(v)]);
+  return `<div class="pad"><div class="btnbox" style="margin-top:0"><div class="between"><h4><span class="btag">BTN</span> Tabungan DP</h4><span class="tag">Tersambung ✓</span></div>
+  <div style="display:flex;align-items:baseline;gap:8px;margin-top:6px"><span class="big">${pct}%</span><span class="mini">Rp ${d.saved} jt / Rp ${d.target} jt</span></div><div class="meter" style="height:12px"><i style="width:${pct}%;background:#2563eb"></i></div>
+  <div class="mini">${left?`Sisa Rp ${left} jt · perkiraan ${mo} bulan dengan setoran Rp ${d.monthly} jt/bln`:'Target DP tercapai ✓'}</div>
+  <svg viewBox="0 0 ${W} ${H}" style="width:100%;margin-top:10px"><line x1="30" x2="${W-10}" y1="${Y(d.target)}" y2="${Y(d.target)}" stroke="var(--gold)" stroke-dasharray="4 4"/><text x="32" y="${Y(d.target)-4}" style="font-size:10px;fill:var(--gold)">target DP</text><polyline fill="none" stroke="#2563eb" stroke-width="2.4" points="${pts.map(q=>q.join(',')).join(' ')}"/>${pts.map(q=>`<circle cx="${q[0]}" cy="${q[1]}" r="3.5" fill="#2563eb"/>`).join('')}</svg>
+  <div class="field" style="margin-top:12px"><label>Target DP <span id="dtv">Rp ${d.target} jt</span></label><input type="range" min="20" max="300" step="5" value="${d.target}" oninput="$('#dtv').textContent='Rp '+this.value+' jt'" onchange="S.dp.target=+this.value;render()"></div>
+  <div class="field"><label>Setoran bulanan <span id="dmv">Rp ${d.monthly} jt</span></label><input type="range" min="1" max="15" value="${d.monthly}" oninput="$('#dmv').textContent='Rp '+this.value+' jt'" onchange="S.dp.monthly=+this.value;render()"></div>
+  <div class="row"><button class="btn sm" onclick="setor(S.dp.monthly)">Setor Rp ${d.monthly} jt (simulasi)</button><button class="btn out sm" onclick="S.dp.linked=false;render()">Putuskan</button></div>
+  <div class="note">Developer hanya melihat sinyal "penabung DP aktif", tanpa angka saldo.</div></div></div>`}
+function kolBox(g,dev){const k=S.kol,fin=k.harga*k.fin/100,dp=k.harga-fin,perDP=dp/k.n,cic=fin/ann(.075,180),perCic=cic/k.n;
+  const st=['Bentuk koperasi (legalitas & notaris digital)','Kumpulkan patungan lahan 400 m²','Ajukan KPR Kolektif BTN atas nama koperasi','Bangun 4 unit & serah-terima'];
+  return `<div class="btnbox"><h4><span class="btag">BTN</span> Skema KPR Kolektif / Koperasi</h4><p class="mini" style="margin-bottom:8px">Khusus kelompok patungan lahan: anggota membentuk koperasi, lalu proyek dibiayai bersama lewat KPR Kolektif BTN.</p>
+  <div class="field"><label>Total proyek (lahan + 4 unit) <span id="kh">Rp ${k.harga} jt</span></label><input type="range" min="400" max="4000" step="100" value="${k.harga}" oninput="$('#kh').textContent='Rp '+this.value+' jt'" onchange="S.kol.harga=+this.value;render()"></div>
+  <div class="field"><label>Anggota inti <span id="kn">${k.n}</span></label><input type="range" min="4" max="12" value="${k.n}" oninput="$('#kn').textContent=this.value" onchange="S.kol.n=+this.value;render()"></div>
+  <div class="field"><label>Porsi KPR Kolektif <span id="kf">${k.fin}%</span></label><input type="range" min="50" max="80" step="5" value="${k.fin}" oninput="$('#kf').textContent=this.value+'%'" onchange="S.kol.fin=+this.value;render()"></div>
+  <div class="kgrid"><div>Plafon KPR kolektif<b>Rp ${Math.round(fin)} jt</b></div><div>DP patungan total<b>Rp ${Math.round(dp)} jt</b></div><div>DP per anggota<b>Rp ${Math.round(perDP)} jt</b></div><div>Cicilan per anggota<b>Rp ${perCic.toFixed(1)} jt/bln</b></div></div>
+  <div class="mini" style="margin:6px 0 8px">Simulasi contoh: tenor 15 th, bunga 7,5%/th. Ketentuan resmi mengikuti BTN.</div>
+  ${k.applied?st.map((t,i)=>`<div class="step ${i<k.step?'done':i===k.step?'now':''}"><i>${i<k.step?'✓':i+1}</i>${t}</div>`).join(''):''}
+  <div class="row" style="margin-top:8px">${dev?'<span class="mini">Developer dapat menjadi pelaksana pembangunan setelah koperasi terbentuk.</span>':`<button class="btn sm" onclick="${k.applied?'S.kol.step=Math.min(4,S.kol.step+1)':'S.kol.applied=true'};render()" ${k.step>=4?'disabled':''}>${!k.applied?'Ajukan ke Koperasi BTN':k.step>=4?'Selesai 🎉':'Lanjut tahap'}</button>`}</div></div>`}
+function btnRight(dev){
+  if(dev){const sum=S.groups.reduce((a,g)=>a+g.pre,0),tot=S.groups.reduce((a,g)=>a+g.m,0);return `<div class="box"><h4><span class="btag">BTN</span> Pre-Approved</h4><div style="display:flex;align-items:baseline;gap:8px"><span class="big">${sum}</span><span class="mini">dari ${tot} anggota</span></div><div class="meter"><i style="width:${sum/tot*100}%;background:#2563eb"></i></div><div class="mini">Status saja, tanpa dokumen pribadi.</div></div>`}
+  const d=S.dp;if(!d.linked)return `<div class="box"><h4><span class="btag">BTN</span> Tabungan DP</h4><p class="mini" style="margin-bottom:8px">Hubungkan Tabungan BTN untuk melacak progres DP.</p><button class="btn sm" onclick="S.ptab='dp';go('profile')">Sambungkan</button></div>`;
+  const pct=Math.min(100,Math.round(d.saved/d.target*100));return `<div class="box" style="cursor:pointer" onclick="S.ptab='dp';go('profile')"><h4><span class="btag">BTN</span> Tabungan DP · ${pct}%</h4><div class="meter"><i style="width:${pct}%;background:#2563eb"></i></div><div class="mini">Rp ${d.saved} jt / Rp ${d.target} jt</div></div>`}
 function completeness(){const p=S.prof;let n=0;if(p.bio)n+=15;if(p.job)n+=10;if(p.tags.length)n+=15;n+=Object.values(p.vault).filter(Boolean).length*10;if(p.cap!==null)n+=20;return Math.min(n,100)}
 function profile(){return S.mode==='dev'?devProfile():userProfile()}
 function userProfile(){
@@ -393,23 +479,24 @@ function userProfile(){
    <div class="field"><label>Gaya hidup</label><div class="chips">${TAGS.concat(['Dekat KRL','Anak-anak','Komunitas seni']).filter((v,i,a)=>a.indexOf(v)===i).map(t=>`<span class="chip ${p.tags.includes(t)?'on':''}" onclick="ptag('${t}')">${t}</span>`).join('')}</div></div>
    <div class="row"><button class="btn" onclick="saveProf()">Simpan</button><button class="btn out" onclick="S.edit=false;render()">Batal</button></div></div>`;
   const vi=[['ktp','KTP'],['npwp','NPWP'],['slip','Slip gaji / bukti penghasilan'],['slik','Hasil cek skor kredit']];
-  const tabs=`<div class="tabs" style="border-bottom:1px solid var(--line)">${[['posts','Kiriman'],['comm','Komunitas'],['pass','Paspor Hunian']].map(([k,l])=>`<button class="${T===k?'on':''}" onclick="S.ptab='${k}';render()">${l}</button>`).join('')}</div>`;
+  const tabs=`<div class="tabs" style="border-bottom:1px solid var(--line)">${[['posts','Kiriman'],['comm','Komunitas'],['pass','Paspor'],['dp','Tabungan DP']].map(([k,l])=>`<button class="${T===k?'on':''}" onclick="S.ptab='${k}';render()">${l}</button>`).join('')}</div>`;
   let body='';
   if(T==='posts')body=mine.length?mine.map(postHTML).join(''):`<div class="pad mini" style="text-align:center;padding:36px">Belum ada kiriman. Ceritakan rumah impianmu di Beranda.</div>`;
   if(T==='comm')body=`<div class="pad">${S.groups.filter(g=>S.joined.has(g.id)).map(g=>groupCard(g,false)).join('')||'<div class="mini" style="text-align:center;padding:30px">Belum bergabung ke komunitas.</div>'}</div>`;
-  if(T==='pass')body=`<div class="pad">
+  if(T==='pass')body=`<div class="pad">${dpMini()}
    <div class="box"><div class="between"><h4>Lapisan 1 · Profil publik</h4><span class="tag">Terlihat algoritma & developer</span></div>
     <div class="kv"><span>Usia</span><span>${p.age} th</span></div><div class="kv"><span>Profesi</span><span>${esc(p.job)}</span></div>
     <div class="kv"><span>Kota target</span><span>${esc(p.city)}</span></div><div class="kv"><span>Gaya hidup</span><span>${p.tags.join(', ')||'-'}</span></div>
     <div class="kv"><span>Target cicilan</span><span>Rp ${p.bmin}–${p.bmax} jt/bln</span></div>
     <div class="kv"><span>Cicilan terverifikasi</span><span>${p.cap!==null?'<b style="color:var(--leaf)">maks. Rp '+p.cap+' jt/bln ✓</b>':'<a style="color:var(--clay);cursor:pointer;font-weight:600" onclick="go(\'credit\')">Belum — cek skor kredit</a>'}</span></div></div>
-   <div class="vault"><h4>🔒 Lapisan 2 · Brankas terenkripsi</h4><div class="lock" style="margin-bottom:6px">Tidak pernah terlihat developer. Bank hanya melihatnya jika kamu menyetujui pengajuan KPR.</div>
+   <div class="vault"><h4>${ic('lock',15)} Lapisan 2 · Brankas terenkripsi</h4><div class="lock" style="margin-bottom:6px">Tidak pernah terlihat developer. Bank hanya melihatnya jika kamu menyetujui pengajuan KPR.</div>${autoKYC()}
     ${vi.map(([k,l])=>`<div class="vrow"><span>${l}</span>${p.vault[k]?'<span class="okk">Terenkripsi ✓</span>':`<button class="btn sm" onclick="S.prof.vault.${k}=true;render()">Unggah</button>`}</div>`).join('')}
-    <label class="sw"><input type="checkbox" ${p.bank?'checked':''} onchange="S.prof.bank=this.checked;toast(this.checked?'Akses bank diizinkan':'Akses bank dicabut');render()"> <span>Izinkan bank mitra membaca brankas untuk satu pengajuan KPR. Bisa dicabut kapan saja.</span></label></div>
-   <div class="note">Prototipe: berkas tidak benar-benar diunggah. Pada produk nyata, penyimpanan dan akses mengacu UU No. 27 Tahun 2022 tentang PDP.</div></div>`;
+    <label class="sw"><input type="checkbox" ${p.bank?'checked':''} onchange="S.prof.bank=this.checked;toast(this.checked?'Akses bank diizinkan':'Akses bank dicabut');render()"> <span>Izinkan BTN membaca brankas saat akad (developer hanya menerima status). Bisa dicabut kapan saja.</span></label></div>
+   ${preBox()}<div class="note">Prototipe: berkas tidak benar-benar diunggah. Pada produk nyata, penyimpanan dan akses mengacu UU No. 27 Tahun 2022 tentang PDP.</div></div>`;
+  if(T==='dp')body=dpBody();
   return `<div class="head"><h2>Profil</h2></div><div class="pcover"></div>
    <div class="phead"><div class="between" style="align-items:flex-end">${av(p.name,0)}<button class="btn out" onclick="S.edit=true;render()">Edit profil</button></div>
-    <div style="margin-top:8px"><span style="font-size:1.2rem;font-weight:800">${esc(p.name)}</span> ${p.cap!==null?'<span class="tag g">Terverifikasi</span>':''}</div>
+    <div style="margin-top:8px"><span style="font-size:1.2rem;font-weight:800">${esc(p.name)}</span> ${p.cap!==null?'<span class="tag g">Terverifikasi</span>':''}${p.pre===2?'<span class="btag" style="margin-left:4px">PRE-APPROVED BTN</span>':''}</div>
     <div class="mini">@${esc(p.name.toLowerCase().split(' ')[0])} · ${p.age} th · ${esc(p.job)} · ${esc(p.city)}</div>
     <p style="margin:8px 0;font-size:.92rem">${esc(p.bio)}</p>
     <div>${p.tags.map(t=>`<span class="tag">${t}</span>`).join('')}<span class="tag c">Rp ${p.bmin}–${p.bmax} jt/bln</span></div>
@@ -457,7 +544,7 @@ function trend(g){const seed=g.s%7,W=520,H=190,pl=30,pr=10,pt=10,pb=24,n=12,fn=4
   for(let i=0;i<n+fn;i+=3)o+=`<text x="${sx(i)}" y="${H-8}" text-anchor="middle">${i<n?'M-'+(n-1-i):'+'+(i-n+1)}</text>`;
   return o+'</svg>'}
 function funnel(){const tot=S.groups.reduce((a,g)=>a+g.m,0),terv=Math.round(S.groups.reduce((a,g)=>a+g.m*g.r/100,0)),conv=Math.round(S.groups.reduce((a,g)=>a+g.m*model(g).q,0));
-  const st=[['Terjangkau',tot],['Aktif 30 hari',Math.round(tot*.85)],['Profil terverifikasi',terv],['Siap penawaran',Math.round(terv*.65)],['Akad (estimasi)',conv]];
+  const st=[['Terjangkau',tot],['Aktif 30 hari',Math.round(tot*.85)],['Pre-Approved BTN',terv],['Siap penawaran',Math.round(terv*.65)],['Akad KPR BTN (est.)',conv]];
   return st.map(([l,v],i)=>`<div style="display:grid;grid-template-columns:130px 1fr 38px;gap:8px;align-items:center;font-size:.76rem;padding:4px 0"><span style="color:var(--ink2)">${l}</span><div class="meter" style="margin:0;height:14px;border-radius:4px"><i style="width:${v/tot*100}%;border-radius:4px;opacity:${1-i*.14}"></i></div><b>${v}</b></div>`).join('')}
 function hist(g){const m=model(g),n=g.m,p=pmf(n,m.q),T=S.T,W=520,H=170,pl=26,pb=22,mxp=Math.max(...p),bw=(W-pl-6)/(n+1);
   let o=`<svg viewBox="0 0 ${W} ${H}">`;
@@ -474,22 +561,26 @@ function dash(){
   return `<div class="head"><h2>Dasbor Analitik</h2></div><div class="pad">
   <div class="kpis"><div class="kpi"><div class="k">Komunitas</div><div class="v">${S.groups.length}</div><div class="d">${ok} memenuhi kriteria</div></div>
    <div class="kpi"><div class="k">Anggota</div><div class="v">${tm}</div><div class="d">terjangkau</div></div>
-   <div class="kpi"><div class="k">P(deal) terbobot</div><div class="v" style="color:${probColor(wp)}">${pc(wp)}%</div><div class="d">rata-rata per anggota</div></div>
+   <div class="kpi"><div class="k">Peluang akad</div><div class="v" style="color:${probColor(wp)}">${pc(wp)}%</div><div class="d">rata-rata terbobot per anggota</div></div>
    <div class="kpi"><div class="k">Unit terserap</div><div class="v">${units}</div><div class="d">estimasi akad</div></div></div>
   <div class="ctl"><div class="field"><label>Komunitas</label><select onchange="S.dg=this.value;render()">${S.groups.map(x=>`<option value="${x.id}" ${x.id===S.dg?'selected':''}>${x.n}</option>`).join('')}</select></div>
    <div class="field"><label>Target unit <span id="tv">${S.T}</span></label><input type="range" min="2" max="20" value="${S.T}" oninput="$('#tv').textContent=this.value" onchange="S.T=+this.value;render()"></div>
    <div class="field"><label>Cicilan proyek <span id="cv">Rp ${d.cic} jt</span></label><input type="range" min="2" max="8" step=".5" value="${d.cic}" oninput="$('#cv').textContent='Rp '+this.value+' jt'" onchange="S.dev.cic=+this.value;render()"></div></div>
-  <div class="cgrid"><div class="cbox"><h4>Probabilitas deal per komunitas</h4><div class="mini">Estimasi model dengan interval kepercayaan 95%</div>${barsCI()}</div>
+  <div class="cgrid"><div class="cbox"><h4>Peluang akad per komunitas</h4><div class="mini">Estimasi kesiapan akad per komunitas (garis = rentang keyakinan 95%)</div>${barsCI()}</div>
    <div class="cbox"><h4>Corong konversi</h4><div class="mini">Dari terjangkau hingga estimasi akad, seluruh komunitas</div>${funnel()}</div></div>
   <div class="cgrid"><div class="cbox"><h4>Distribusi unit terserap · ${g.n}</h4><div class="mini">Peluang ≥ ${S.T} unit: <b style="color:${probColor(h.pT)}">${pc(h.pT)}%</b> · rata-rata ${h.mean.toFixed(1)} unit</div>${h.svg}</div>
    <div class="cbox"><h4>Tren indeks permintaan · ${g.n}</h4><div class="mini">12 minggu terakhir + proyeksi 4 minggu (pita = ketidakpastian)</div>${trend(g)}</div></div>
-  <div class="cgrid"><div class="cbox"><h4>Faktor penentu P(deal) · ${g.n}</h4><div class="mini">Kontribusi ke log-odds. Hasil: <b style="color:${probColor(m.p)}">${pc(m.p)}%</b> (${pc(m.lo)}–${pc(m.hi)}%)</div>${factorsHTML(g)}</div>
+  <div class="cgrid"><div class="cbox"><h4>Faktor penentu peluang akad · ${g.n}</h4><div class="mini">Seberapa besar tiap faktor menaikkan atau menurunkan peluang. Hasil: <b style="color:${probColor(m.p)}">${pc(m.p)}%</b> (${pc(m.lo)}–${pc(m.hi)}%)</div>${factorsHTML(g)}</div>
    <div class="cbox"><h4>Peta panas permintaan</h4><div class="mini">Indeks 0–100 per area dan tipe hunian</div>${heat()}</div></div>
   <div class="note">Prototipe: seluruh angka dihitung dari model contoh di halaman ini (regresi logistik sederhana + binomial), bukan data pasar nyata. Pada produk nyata, AI Agent dilatih dari perilaku pengguna, komunitas, dan hasil deal.</div></div>`}
 /* ---------- AI Agent chat ---------- */
-S.ai={open:false,busy:false,msgs:{user:[{w:'bot',t:'Halo! Saya AI Agent karsaLOKA. Saya bisa bantu mencarikan komunitas yang cocok, menjelaskan skor kredit, dan mendampingi proses deal.'}],dev:[{w:'bot',t:'Halo! Saya AI Agent untuk developer. Saya bisa membaca probabilitas deal, menyaring komunitas siap, dan menyarankan harga cicilan proyek.'}]}};
-const AICHIPS={user:['Komunitas mana yang cocok?','Cek kesiapan kredit saya','Apa itu Paspor Hunian?','Apakah data saya aman?'],dev:['Komunitas paling siap?','Cicilan proyek ideal?','Peluang capai target unit','Ringkas tren permintaan']};
-function aiToggle(o){S.ai.open=o;$('#aip').classList.toggle('open',o);$('#fab').style.display=o?'none':'flex';if(o){renderAI();setTimeout(()=>$('#aiq').focus(),50)}}
+S.ai={open:false,busy:false,msgs:{user:[{w:'bot',t:'Halo! Saya AI Agent karsaLOKA. Saya bisa bantu mencarikan komunitas yang cocok, menjelaskan skor kredit, dan mendampingi proses deal.'}],dev:[{w:'bot',t:'Halo! Saya AI Agent untuk developer. Saya bisa membaca peluang akad, menyaring komunitas siap, dan menyarankan harga cicilan proyek.'}]}};
+const AICHIPS={user:['Komunitas mana yang cocok?','Cek kesiapan kredit saya','Skema BTN apa saja?','Apakah data saya aman?'],dev:['Komunitas paling siap?','Cicilan proyek ideal?','Peluang capai target unit','Anggota Pre-Approved BTN?']};
+function positionAI(){const a=$('#aip'),f=$('#fab'),r=$('#right').getBoundingClientRect();
+  if(innerWidth>=1021&&r.width>0){a.style.cssText=`right:${innerWidth-r.right+12}px;width:${r.width-24}px;top:64px;bottom:12px;height:auto;max-height:none`;f.style.right=(innerWidth-r.right+18)+'px';f.style.bottom='18px'}
+  else{a.style.cssText='';f.style.right='';f.style.bottom=''}}
+addEventListener('resize',positionAI);
+function aiToggle(o){positionAI();S.ai.open=o;$('#aip').classList.toggle('open',o);$('#fab').style.display=o?'none':'flex';if(o){renderAI();setTimeout(()=>$('#aiq').focus(),50)}}
 function renderAI(scroll=true){
   const m=S.mode,box=$('#aimsgs');$('#aisub').textContent=m==='dev'?'Mode Developer · estimasi prototipe':'Mode Pengguna · estimasi prototipe';
   box.innerHTML=S.ai.msgs[m].map(x=>`<div class="msg ${x.w==='me'?'me':'bot'}"><small>${x.w==='me'?'Kamu':'AI Agent'}</small>${esc(x.t)}${x.a?`<div class="aiact">${x.a.map(([l,k])=>`<button onclick="aiAct('${k}')">${l}</button>`).join('')}</div>`:''}</div>`).join('')+(S.ai.busy?'<div class="typing"><i></i><i></i><i></i></div>':'');
@@ -497,29 +588,31 @@ function renderAI(scroll=true){
   if(scroll)box.scrollTop=box.scrollHeight}
 function aiAct(k){const [t,a,b]=k.split(':');
   if(t==='g'){go('group',a)}else if(t==='p'){go(a)}else if(t==='d'){S.dg=a;go('dash')}
-  else if(t==='j'){S.joined.add(a);render();toast('Bergabung ke komunitas')}
+  else if(t==='t'){S.ptab=a;go('profile')}else if(t==='j'){S.joined.add(a);render();toast('Bergabung ke komunitas')}
   else if(t==='c'){S.dev.cic=+a;render();toast('Cicilan proyek diatur ke Rp '+a+' jt')}
   if(window.innerWidth<=700)aiToggle(false)}
 function aiReply(q){const l=q.toLowerCase(),G=S.groups;
   if(S.mode==='user'){
+    if(/btn|pre-?approved|koperasi|kolektif|skema/.test(l))return {t:'Tiga skema BTN di karsaLOKA:\n• Pre-Approved KPR BTN: ajukan dari Paspor Hunian setelah brankas lengkap\n• Pelacak Tabungan DP: hubungkan Tabungan BTN untuk memantau progres DP\n• KPR Kolektif / Koperasi BTN: untuk kelompok patungan lahan seperti Patungan Lahan Lembang\nSemuanya simulasi di prototipe ini.',a:[['Pre-Approved','t:pass:'],['Tabungan DP','t:dp:'],['KPR Kolektif','g:g2:']]};
     if(/cocok|komunitas|grup|rekomendasi|gabung/.test(l)){const c=[...G].sort((a,b)=>b.s-a.s).filter(g=>!S.joined.has(g.id)).slice(0,2);
       if(!c.length)return {t:'Kamu sudah bergabung ke semua komunitas yang ada. Aktiflah berdiskusi supaya developer melihat minatmu.'};
       return {t:'Berdasarkan tag dan target cicilanmu, ini yang paling cocok:\n'+c.map(g=>`• ${g.n} (${g.c}), kecocokan ${g.s}%, cicilan ${g.b}`).join('\n'),a:[['Buka '+c[0].n,'g:'+c[0].id+':'],['Gabung '+c[0].n,'j:'+c[0].id+':']]}}
-    if(/kredit|skor|slik|cicil|ojk/.test(l))return S.prof.cap!==null?{t:`Hasil simulasimu: kolektabilitas ${S.prof.kol}, cicilan hunian disarankan maks. Rp ${S.prof.cap} jt/bln. Developer hanya melihat rentang ini, bukan dokumenmu.`,a:[['Lihat Paspor','p:profile:']]}
+    if(/kredit|skor|slik|cicil|ojk/.test(l))return S.prof.cap!==null?{t:`Hasil simulasimu: kolektabilitas ${S.prof.kol}, cicilan hunian disarankan maks. Rp ${S.prof.cap} jt/bln. Developer hanya melihat rentang ini, bukan dokumenmu. Langkah berikutnya: Pre-Approved KPR BTN dari Paspor Hunian.`,a:[['Pre-Approved KPR BTN','t:pass:']]}
       :{t:'Kamu belum menjalankan cek. Saya hanya membaca data kredit setelah kamu menyetujui, lewat mitra berizin ke SLIK OJK. Di prototipe ini hasilnya simulasi.',a:[['Jalankan cek','p:credit:']]};
     if(/paspor|profil|lengkap/.test(l)){const c=completeness();return {t:`Paspor Hunian punya dua lapis: profil publik yang dibaca algoritma, dan brankas terenkripsi untuk KTP, NPWP, slip gaji, dan hasil kredit. Kelengkapan profilmu ${c}%${c<80?'. Unggah dokumen di brankas dan jalankan cek kredit untuk menaikkannya.':'.'}`,a:[['Buka Profil','p:profile:']]}}
     if(/aman|privasi|data|pdp/.test(l))return {t:'Developer tidak pernah melihat dokumenmu. Bank hanya bisa membaca brankas jika kamu menyetujui satu pengajuan KPR, dan izin itu bisa dicabut. Rancangannya mengacu UU No. 27 Tahun 2022 tentang PDP.'};
     if(/deal|penawaran|developer/.test(l))return {t:S.dealStep?`Deal aktifmu ada di tahap ${Math.min(S.dealStep+1,5)} dari 5: ${STEPS[Math.min(S.dealStep,4)]}.`:'Belum ada deal aktif. Developer mengirim penawaran setelah menilai kesiapan komunitasmu. Makin banyak anggota terverifikasi, makin menarik kelompokmu.',a:[['Buka Deal Room','p:deal:']]};
-    if(/dp|tabung|uang muka/.test(l))return {t:'Besaran DP bergantung program dan bank. Di Deal Room kamu bisa mensimulasikan DP bertahap sesuai tabungan anggota saat ada penawaran.'};
+    if(/dp|tabung|uang muka/.test(l)){const d=S.dp;return d.linked?{t:`Tabungan DPmu ${Math.min(100,Math.round(d.saved/d.target*100))}% (Rp ${d.saved} jt dari Rp ${d.target} jt). Dengan setoran Rp ${d.monthly} jt/bln, target tercapai sekitar ${Math.max(0,Math.ceil((d.target-d.saved)/d.monthly))} bulan lagi.`,a:[['Buka pelacak','t:dp:']]}:{t:'Besaran DP bergantung program dan bank. Sambungkan Tabungan BTN supaya progres DP terbaca otomatis dan terlihat sebagai sinyal komitmen.',a:[['Sambungkan Tabungan BTN','t:dp:']]}}
     return {t:'Saya bisa bantu soal: komunitas yang cocok, cek kesiapan kredit, Paspor Hunian, privasi data, dan proses deal. Coba salah satu pertanyaan cepat di bawah.'}}
+  if(/btn|pre-?approved/.test(l))return {t:'Anggota berstatus Pre-Approved KPR BTN:\n'+G.map(x=>`• ${x.n}: ${x.pre} dari ${x.m} anggota`).join('\n')+'\n\nHanya status yang terlihat, tanpa dokumen pribadi.',a:[['Buka Kolam','p:pool:']]};
   const g=G.find(x=>x.id===S.dg),ms=G.map(x=>({g:x,m:model(x)})).sort((a,b)=>b.m.p-a.m.p);
-  if(/probab|peluang|deal|siap|kolam|komunitas|rekomendasi/.test(l)&&!/unit|target|serap/.test(l)){const t=ms[0];return {t:'Peringkat probabilitas deal:\n'+ms.map(x=>`• ${x.g.n}: ${pc(x.m.p)}% (CI ${pc(x.m.lo)}–${pc(x.m.hi)}%)`).join('\n')+`\n\n${t.g.n} paling menjanjikan karena skor AI ${t.g.s} dan kesiapan kredit ${t.g.r}%.`,a:[['Analitik '+t.g.n,'d:'+t.g.id+':'],['Kirim penawaran','p:pool:']]}}
+  if(/probab|peluang|deal|siap|kolam|komunitas|rekomendasi/.test(l)&&!/unit|target|serap/.test(l)){const t=ms[0];return {t:'Peringkat peluang akad:\n'+ms.map(x=>`• ${x.g.n}: ${pc(x.m.p)}% (rentang ${pc(x.m.lo)}–${pc(x.m.hi)}%)`).join('\n')+`\n\n${t.g.n} paling menjanjikan karena skor AI ${t.g.s} dan kesiapan kredit ${t.g.r}%.`,a:[['Analitik '+t.g.n,'d:'+t.g.id+':'],['Kirim penawaran','p:pool:']]}}
   if(/harga|cicilan|tipe|ideal/.test(l)){let best=null;const old=S.dev.cic;for(let c=2;c<=8;c+=.5){S.dev.cic=c;const wp=G.reduce((a,x)=>a+model(x).p*x.m,0)/G.reduce((a,x)=>a+x.m,0);if(!best||wp>best.wp)best={c,wp}}S.dev.cic=old;
-    return {t:`Dengan model saat ini, cicilan proyek sekitar Rp ${best.c} jt/bln memaksimalkan probabilitas deal terbobot (${pc(best.wp)}%). Saat ini proyekmu di Rp ${old} jt.`,a:[['Terapkan Rp '+best.c+' jt','c:'+best.c+':']]}}
+    return {t:`Dengan model saat ini, cicilan proyek sekitar Rp ${best.c} jt/bln memaksimalkan peluang akad terbobot (${pc(best.wp)}%). Saat ini proyekmu di Rp ${old} jt.`,a:[['Terapkan Rp '+best.c+' jt','c:'+best.c+':']]}}
   if(/unit|target|serap/.test(l)){const h=hist(g);return {t:`Untuk ${g.n}: rata-rata ${h.mean.toFixed(1)} unit terserap, peluang mencapai ≥ ${S.T} unit sekitar ${pc(h.pT)}%.`,a:[['Buka grafik','d:'+g.id+':']]}}
   if(/tren|permintaan|naik/.test(l))return {t:`Indeks permintaan ${g.n} cenderung naik dalam 12 minggu terakhir dengan proyeksi 4 minggu ke depan yang masih menanjak. Area dengan minat tertinggi: Bandung Timur, tipe 45 (indeks 91).`,a:[['Lihat dasbor','d:'+g.id+':']]};
   if(/penawaran|offer/.test(l))return {t:S.dealStep?`Deal room aktif di tahap ${Math.min(S.dealStep+1,5)} dari 5.`:'Belum ada penawaran aktif. Pilih komunitas di Kolam, lalu kirim penawaran.',a:[['Buka Kolam','p:pool:']]};
-  return {t:'Saya bisa membaca probabilitas deal, menyaring komunitas siap, menyarankan cicilan proyek, dan memperkirakan unit terserap. Coba pertanyaan cepat di bawah.'}}
+  return {t:'Saya bisa membaca peluang akad, menyaring komunitas siap, menyarankan cicilan proyek, dan memperkirakan unit terserap. Coba pertanyaan cepat di bawah.'}}
 function aiSend(t){const i=$('#aiq'),q=(t||i.value).trim();if(!q||S.ai.busy)return;i.value='';const m=S.mode;S.ai.msgs[m].push({w:'me',t:q});S.ai.busy=true;renderAI();
   setTimeout(()=>{const r=aiReply(q);S.ai.msgs[m].push({w:'bot',t:r.t,a:r.a});S.ai.busy=false;renderAI()},650)}
 /* ---------- actions ---------- */
@@ -542,13 +635,14 @@ function chk(){
   $('#cr').innerHTML='<div class="note">Menghubungi mitra data kredit (simulasi)…</div>';
   setTimeout(()=>{const i=+$('#inc').value,d=+$('#debt').value,j=$('#job').value,dti=d/i;let k=dti<.2?1:dti<.35?2:3;if(j!=='Karyawan tetap'&&k===1)k=2;
    const cap=Math.max(0,Math.round((i*.35-d)*10)/10);S.prof.cap=cap;S.prof.kol=k;S.prof.vault.slik=true;const l={1:'Lancar',2:'Dalam perhatian khusus',3:'Perlu perbaikan'}[k];
-   $('#cr').innerHTML=`<div class="result"><b style="color:var(--leaf)">Kolektabilitas simulasi: ${k} (${l})</b><br>Rasio cicilan ${(dti*100).toFixed(0)}% dari penghasilan<br>Rentang cicilan hunian disarankan: <b>maks. Rp ${cap} jt/bln</b><div class="mini" style="margin-top:6px">Yang tampil ke developer hanya rentang cicilan ini, bukan dokumenmu.</div></div>`},900)}
+   $('#cr').innerHTML=`<div class="result"><b style="color:var(--leaf)">Kolektabilitas simulasi: ${k} (${l})</b><br>Rasio cicilan ${(dti*100).toFixed(0)}% dari penghasilan<br>Rentang cicilan hunian disarankan: <b>maks. Rp ${cap} jt/bln</b><div class="mini" style="margin-top:6px">Yang tampil ke developer hanya rentang cicilan ini, bukan dokumenmu.</div><button class="btn sm" style="margin-top:12px" onclick="S.ptab='pass';go('profile')">Lanjut: Pre-Approved KPR BTN →</button></div>`},900)}
 $('#gopost').onclick=()=>{S.page='home';render();const t=$('#np');if(t)t.focus()};
 function render(){
   const f={home,groups,pool,group,credit,deal,about,profile,dash}[S.page];
   const keep=document.activeElement&&document.activeElement.id,val=keep?document.activeElement.value:null;
   $('#center').innerHTML=f();$('#right').innerHTML=rightPanel();renderChrome();
   if(keep&&$('#'+keep)){const e=$('#'+keep);e.value=val;e.focus()}
+  positionAI();if($('#live'))liveCredit();
 }
 render();
 </script>
