@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>karsaLOKA</title>
+<title>KarsaLoka</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#14202b;--ink2:#44525f;--mute:#8693a0;--line:#ebe6dd;--bg:#f6f2ea;--card:#fff;--clay:#c8553d;--clay2:#a8402b;--leaf:#2f6f5e;--leafbg:#e4f0ec;--sand:#f1ebe0;--gold:#e6a23c;--night:#101a23}
@@ -55,6 +55,7 @@ body.dev{--clay:#2f6f5e;--clay2:#245648;--leafbg:#fbf0d9}
 .btn.ok{background:var(--leaf)}
 .btn.sm{padding:6px 14px;font-size:.76rem}
 .btn:disabled{opacity:.45;cursor:default}
+.pimg{margin:8px 0 6px;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
 .av{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:700;font-size:.88rem}
 .av.s{width:34px;height:34px;font-size:.72rem}
 .tag{display:inline-block;background:var(--leafbg);color:var(--leaf);font-size:.7rem;font-weight:600;padding:2px 10px;border-radius:99px;margin:0 4px 4px 0}
@@ -260,11 +261,11 @@ body.dev .mai{color:#04140d}
 </style>
 </head>
 <body>
-<div class="mtop"><div class="mlock"><span class="n">karsa<b>LOKA</b></span><span class="mrow"><span class="bybtn">by <b>BTN</b></span><span class="demotag">DEMO</span></span></div><div class="mode" id="mmode"></div><button class="mai" onclick="aiToggle(true)" aria-label="Tanya AI Agent"></button><span class="mmark"><svg viewBox="0 0 48 48" width="32" height="32" aria-label="karsaLOKA"><rect width="48" height="48" rx="13" fill="var(--clay)"/><path d="M11 25 24 13l13 12" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 24v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3V24" fill="#fff"/><circle cx="21" cy="30" r="1.9" fill="var(--clay)"/><circle cx="27" cy="30" r="1.9" fill="var(--clay)"/></svg></span></div>
-<a class="brandfix" href="#" onclick="go('home');return false"><svg viewBox="0 0 48 48" width="38" height="38" aria-label="karsaLOKA"><rect width="48" height="48" rx="13" fill="var(--clay)"/><path d="M11 25 24 13l13 12" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 24v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3V24" fill="#fff"/><circle cx="21" cy="30" r="1.9" fill="var(--clay)"/><circle cx="27" cy="30" r="1.9" fill="var(--clay)"/></svg><span class="bybtn">by <b>BTN</b></span></a>
+<div class="mtop"><div class="mlock"><span class="n">Karsa<b>Loka</b></span><span class="mrow"><span class="bybtn">by <b>BTN</b></span><span class="demotag">DEMO</span></span></div><div class="mode" id="mmode"></div><button class="mai" onclick="aiToggle(true)" aria-label="Tanya AI Agent"></button><span class="mmark"><svg viewBox="0 0 48 48" width="32" height="32" aria-label="KarsaLoka"><rect width="48" height="48" rx="13" fill="var(--clay)"/><path d="M11 25 24 13l13 12" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 24v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3V24" fill="#fff"/><circle cx="21" cy="30" r="1.9" fill="var(--clay)"/><circle cx="27" cy="30" r="1.9" fill="var(--clay)"/></svg></span></div>
+<a class="brandfix" href="#" onclick="go('home');return false"><svg viewBox="0 0 48 48" width="38" height="38" aria-label="KarsaLoka"><rect width="48" height="48" rx="13" fill="var(--clay)"/><path d="M11 25 24 13l13 12" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 24v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3V24" fill="#fff"/><circle cx="21" cy="30" r="1.9" fill="var(--clay)"/><circle cx="27" cy="30" r="1.9" fill="var(--clay)"/></svg><span class="bybtn">by <b>BTN</b></span></a>
 <div class="app">
   <aside class="left">
-    <div class="logo">karsa<b>LOKA</b></div>
+    <div class="logo">Karsa<b>Loka</b></div>
     <div class="demolbl"><span class="demotag">DEMO</span> ganti peran untuk melihat tampilan</div>
     <div class="mode" id="dmode"></div>
     <div class="nav" id="nav"></div>
@@ -277,7 +278,7 @@ body.dev .mai{color:#04140d}
 </div>
 <nav class="bnav" id="bnav"></nav>
 <button class="fab" id="fab" onclick="aiToggle(true)" aria-label="Tanya AI Agent"><span class="ico"></span><span class="fabtxt">Tanya AI Agent</span></button>
-<section class="aip" id="aip"><div class="aihead"><span class="dot"></span><div><b>AI Agent karsaLOKA</b><div class="mini" id="aisub"></div></div><button onclick="aiToggle(false)" aria-label="Tutup">×</button></div>
+<section class="aip" id="aip"><div class="aihead"><span class="dot"></span><div><b>AI Agent KarsaLoka</b><div class="mini" id="aisub"></div></div><button onclick="aiToggle(false)" aria-label="Tutup">×</button></div>
 <div class="aimsgs" id="aimsgs"></div><div class="aichips" id="aichips"></div>
 <div class="aiin"><input id="aiq" placeholder="Tanya apa saja..." onkeydown="if(event.key==='Enter')aiSend()"><button class="btn sm" onclick="aiSend()">Kirim</button></div></section>
 
@@ -286,7 +287,33 @@ const $=s=>document.querySelector(s);
 const COL=['#c8553d','#2f6f5e','#e6a23c','#4a6fa5','#8a5a9e','#3d8b8b'];
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const ini=n=>n.split(' ').map(x=>x[0]).slice(0,2).join('');
-const av=(n,c=0,s='')=>`<div class="av ${s}" style="background:${COL[c%6]}">${ini(n)}</div>`;
+const AVS={'Andi Pratama':0,'Rian Pratama':0,'Dimas Anggara':0,'Sinta Maharani':2,'Griya Asri':'b','Nusa Bangun':'b'};
+const hsh=n=>{let h=7;for(const ch of n)h=(h*31+ch.charCodeAt(0))>>>0;return h};
+function avSVG(n){
+  const h=hsh(n),o=AVS[n];
+  const bgs=['#f3d9c9','#d5e8df','#f6e3bd','#d6e0ee','#e6d8ec','#cfe5e5'],bg=bgs[h%6];
+  if(o==='b'){const c=(h>>>3)%2?'#2f6f5e':'#3d6fb0';return `<svg viewBox="0 0 64 64"><rect width="64" height="64" fill="${bg}"/><rect x="10" y="26" width="18" height="28" rx="2" fill="${c}"/><rect x="30" y="16" width="22" height="38" rx="2" fill="#1d2b36"/><g fill="#fff" opacity=".85"><rect x="14" y="31" width="4" height="4"/><rect x="20" y="31" width="4" height="4"/><rect x="14" y="39" width="4" height="4"/><rect x="20" y="39" width="4" height="4"/><rect x="35" y="21" width="4" height="4"/><rect x="43" y="21" width="4" height="4"/><rect x="35" y="29" width="4" height="4"/><rect x="43" y="29" width="4" height="4"/><rect x="35" y="37" width="4" height="4"/><rect x="43" y="37" width="4" height="4"/></g><rect x="6" y="54" width="52" height="3" rx="1.5" fill="#1d2b36" opacity=".35"/></svg>`}
+  const skin=['#f1c9a5','#e0a97d','#c68b5e','#a8714a'][(h>>>3)%4],cloth=COL[(h>>>5)%6],hair=['#2b1d16','#3a2a20','#1c1c1f','#5a3b26'][(h>>>7)%4];
+  const st=o!==undefined?o:(h>>>9)%4;
+  let back='',front='';
+  if(st===1)back=`<path d="M19 28c0-13 6-19 13-19s13 6 13 19v17H19z" fill="${hair}"/>`;
+  if(st===2){back=`<ellipse cx="32" cy="29" rx="15" ry="17" fill="${cloth}" opacity=".9"/>`;}
+  else front=`<path d="M21 26c0-9 4-14 11-14s11 5 11 14c-3-5-7-7-11-7s-8 2-11 7z" fill="${hair}"/>`+(st===3?`<circle cx="32" cy="10" r="5" fill="${hair}"/>`:'');
+  const face=st===2?`<ellipse cx="32" cy="30" rx="9.5" ry="10.5" fill="${skin}"/>`:`<ellipse cx="32" cy="29" rx="10" ry="11" fill="${skin}"/>`;
+  return `<svg viewBox="0 0 64 64"><rect width="64" height="64" fill="${bg}"/>${back}<path d="M6 66c0-14 12-19 26-19s26 5 26 19z" fill="${cloth}"/><rect x="28" y="38" width="8" height="10" rx="3" fill="${skin}"/>${face}${front}<circle cx="28" cy="30" r="1.2" fill="#2a1d16"/><circle cx="36" cy="30" r="1.2" fill="#2a1d16"/><path d="M29 35q3 2.4 6 0" stroke="#7a3b2a" stroke-width="1.3" fill="none" stroke-linecap="round"/></svg>`;
+}
+const av=(n,c=0,s='')=>`<div class="av ${s}" style="background:${COL[c%6]};overflow:hidden">${avSVG(n)}</div>`;
+function tree(x,y,r=16){return `<rect x="${x-2}" y="${y}" width="4" height="${r}" fill="#6b4a32"/><circle cx="${x}" cy="${y}" r="${r}" fill="#3f8a63"/><circle cx="${x-r*.5}" cy="${y+r*.35}" r="${r*.7}" fill="#4a9a70"/>`}
+function hseA(x,y,w,h,wall,roof){return `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${wall}"/><path d="M${x-6} ${y} L${x+w/2} ${y-h*.55} L${x+w+6} ${y}Z" fill="${roof}"/><rect x="${x+w/2-7}" y="${y+h-26}" width="14" height="26" rx="2" fill="#6b4a32"/><rect x="${x+8}" y="${y+12}" width="16" height="14" rx="2" fill="#bfe3f0"/><rect x="${x+w-24}" y="${y+12}" width="16" height="14" rx="2" fill="#bfe3f0"/>`}
+function houseSVG(v){
+  const sky='<defs><linearGradient id="sk'+v+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe8f5"/><stop offset="1" stop-color="#fdf3e0"/></linearGradient></defs>';
+  let b='';
+  if(v===0){b=`<rect width="400" height="200" fill="url(#sk0)"/><circle cx="340" cy="38" r="18" fill="#f7c76a"/><path d="M0 130 Q100 90 200 125 T400 115 V200 H0Z" fill="#9cc9a6"/><rect y="150" width="400" height="50" fill="#7fb48c"/>${hseA(40,100,70,50,'#f3e3c8','#c8553d')}${hseA(165,95,76,55,'#fff','#2f6f5e')}${hseA(295,100,70,50,'#f6d9b3','#a8402b')}<path d="M150 200 L200 150 L250 200Z" fill="#e9dcc3"/>${tree(125,128,14)}${tree(268,126,13)}${tree(20,132,12)}`}
+  if(v===1){b=`<rect width="400" height="200" fill="url(#sk1)"/><circle cx="60" cy="40" r="16" fill="#f7c76a"/><rect y="148" width="400" height="52" fill="#7fb48c"/>${hseA(130,86,130,64,'#fff8ec','#c8553d')}<rect x="150" y="104" width="22" height="22" rx="2" fill="#bfe3f0"/><rect x="218" y="104" width="22" height="22" rx="2" fill="#bfe3f0"/>${tree(80,118,22)}${tree(330,122,18)}<g fill="#d98a3a"><ellipse cx="290" cy="170" rx="14" ry="8"/><circle cx="302" cy="162" r="7"/><path d="M297 157l2-7 4 5zM305 157l4-6 1 7z"/></g><g fill="#e56b8a"><circle cx="40" cy="172" r="4"/><circle cx="54" cy="178" r="4"/><circle cx="352" cy="176" r="4"/></g><path d="M195 150 Q205 175 170 200 H230 Q200 180 205 150Z" fill="#e9dcc3"/>`}
+  if(v===2){b=`<rect width="400" height="200" fill="#e8efe0"/><rect x="40" y="20" width="320" height="160" rx="6" fill="#bcd9a8" stroke="#2f6f5e" stroke-width="2.5" stroke-dasharray="7 5"/><path d="M200 20V180M40 100H360" stroke="#2f6f5e" stroke-width="2" stroke-dasharray="7 5"/>${[[70,36],[230,36],[70,116],[230,116]].map(([x,y],i)=>`<rect x="${x}" y="${y}" width="100" height="48" rx="3" fill="#fff" stroke="#c8553d" stroke-width="2"/><path d="M${x} ${y} L${x+50} ${y-0} " /><text x="${x+50}" y="${y+30}" text-anchor="middle" font-family="Poppins,sans-serif" font-size="14" font-weight="700" fill="#c8553d">Unit ${i+1}</text>`).join('')}<rect x="190" y="90" width="20" height="20" rx="10" fill="#2f6f5e"/><text x="200" y="195" text-anchor="middle" font-family="Poppins,sans-serif" font-size="11" fill="#2f6f5e" font-weight="600">Lahan 400 m² · 4 unit</text>`}
+  if(v===3){b=`<rect width="400" height="200" fill="url(#sk3)"/><rect y="150" width="400" height="50" fill="#7fb48c"/><rect x="40" y="70" width="190" height="80" fill="#f3e3c8"/><rect x="34" y="62" width="202" height="12" rx="3" fill="#2f6f5e"/><rect x="54" y="88" width="64" height="40" rx="3" fill="#bfe3f0"/><rect x="146" y="88" width="64" height="40" rx="3" fill="#bfe3f0"/><rect x="62" y="108" width="30" height="5" fill="#8a5a3a"/><rect x="66" y="113" width="3" height="14" fill="#8a5a3a"/><rect x="86" y="113" width="3" height="14" fill="#8a5a3a"/><rect x="156" y="104" width="26" height="16" rx="2" fill="#44525f"/><path d="M270 150 L300 100 L330 150" stroke="#e6a23c" stroke-width="5" fill="none"/><path d="M300 100 L355 150" stroke="#c8553d" stroke-width="7" stroke-linecap="round"/><circle cx="370" cy="132" r="4" fill="#2f6f5e"/>${tree(250,125,16)}<g stroke="#44525f" stroke-width="3" fill="none"><path d="M262 90v-30h50v30"/></g><circle cx="287" cy="62" r="5" fill="#e6a23c"/>`}
+  return `<svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" style="display:block;width:100%;height:auto" role="img" aria-label="Ilustrasi hunian">${sky}${b}</svg>`;
+}
 
 const IC={home:'<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/>',users:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',shield:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>',deal:'<path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/>',user:'<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',info:'<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>',dash:'<path d="M3 3v18h18"/><path d="M7 16V9"/><path d="M12 16V5"/><path d="M17 16v-4"/>',pool:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/>',landmark:'<path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M12 2 3 7h18z"/>',lock:'<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',spark:'<path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/>'};
 function ic(n,sz=22){return `<svg class="svgi" viewBox="0 0 24 24" width="${sz}" height="${sz}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n]}</svg>`}
@@ -300,11 +327,11 @@ const S={mode:'user',page:'home',tab:'foryou',gid:null,dealStep:1,
   {id:'g3',pre:11,bm:4,n:'Dari Kontrakan ke Rumah',m:32,c:'Jabodetabek',d:'Pekerja muda Bekasi–Depok yang ingin lepas dari kontrakan.',s:84,r:79,b:'Rp 3–5 jt/bln',tg:['Pekerja muda','KPR pertama']},
   {id:'g4',pre:2,bm:5,n:'Freelancer Punya Rumah',m:21,c:'Jabodetabek',d:'Belajar siapkan syarat KPR untuk penghasilan tidak tetap.',s:69,r:58,b:'Rp 4–6 jt/bln',tg:['Freelance','Tips KPR']}],
  posts:[
-  {id:1,k:'dev',n:'Griya Asri',h:'@griyaasri',time:'12m',t:'Kami buka konsultasi untuk komunitas 10+ orang di Bandung Timur. Siapkan profil kelompok kalian, kami lihat kecocokan kawasannya.',tg:['Developer','Bandung'],l:18,rp:4,rep:[]},
-  {id:2,k:'user',n:'Rian Pratama',h:'@rian',time:'34m',t:'Cari klaster tenang di Bandung Timur yang ramah WFH dan boleh pelihara kucing. Cicilan target 4–5 jt. Ada yang sefrekuensi?',tg:['WFH','Pet-friendly'],l:24,rp:2,rep:[{n:'Sinta Maharani',t:'Aku juga! Gabung Cibiru Hijau yuk.'}]},
-  {id:3,k:'user',n:'Sinta Maharani',h:'@sinta',time:'1j',t:'Capek ngontrak. Kalau kita patungan beli lahan 400 m² lalu bangun 4 unit, mungkin nggak ya? 🏡',tg:['Hunian bersama'],l:41,rp:9,rep:[]},
+  {id:1,k:'dev',n:'Griya Asri',h:'@griyaasri',time:'12m',t:'Kami buka konsultasi untuk komunitas 10+ orang di Bandung Timur. Siapkan profil kelompok kalian, kami lihat kecocokan kawasannya.',img:0,tg:['Developer','Bandung'],l:18,rp:4,rep:[]},
+  {id:2,k:'user',n:'Rian Pratama',h:'@rian',time:'34m',t:'Cari klaster tenang di Bandung Timur yang ramah WFH dan boleh pelihara kucing. Cicilan target 4–5 jt. Ada yang sefrekuensi?',img:1,tg:['WFH','Pet-friendly'],l:24,rp:2,rep:[{n:'Sinta Maharani',t:'Aku juga! Gabung Cibiru Hijau yuk.'}]},
+  {id:3,k:'user',n:'Sinta Maharani',h:'@sinta',time:'1j',t:'Capek ngontrak. Kalau kita patungan beli lahan 400 m² lalu bangun 4 unit, mungkin nggak ya? 🏡',img:2,tg:['Hunian bersama'],l:41,rp:9,rep:[]},
   {id:4,k:'user',n:'Dimas Anggara',h:'@dimas',time:'2j',t:'Tips buat yang freelance: catat pemasukan 12 bulan terakhir. Itu modal utama kalau mau ajukan KPR nanti.',tg:['Tips KPR','Freelance'],l:67,rp:21,rep:[]},
-  {id:5,k:'dev',n:'Nusa Bangun',h:'@nusabangun',time:'3j',t:'Survei kecil: kalian lebih butuh ruang kerja bersama atau taman bermain anak di klaster? Jawab di balasan ya.',tg:['Developer','Survei'],l:33,rp:6,rep:[]}],
+  {id:5,k:'dev',n:'Nusa Bangun',h:'@nusabangun',time:'3j',t:'Survei kecil: kalian lebih butuh ruang kerja bersama atau taman bermain anak di klaster? Jawab di balasan ya.',img:3,tg:['Developer','Survei'],l:33,rp:6,rep:[]}],
  myid:100,ptab:'posts',edit:false,dp:{linked:true,target:100,saved:75,monthly:3,hist:[48,54,60,66,71,75]},kol:{harga:1600,n:9,fin:70,applied:false,step:0},
  prof:{name:'Andi Pratama',age:27,job:'Desainer grafis (freelance)',city:'Bandung',bio:'Pekerja remote yang ingin punya rumah tenang dengan taman kecil dan teman kucing.',bmin:4,bmax:5,tags:['WFH','Pet-friendly'],cap:null,kol:null,pre:0,plaf:0,vault:{ktp:false,npwp:false,slip:false,slik:false},bank:false},
  dev:{name:'Griya Asri',bio:'Pengembang klaster hunian hijau di Bandung Timur dan Bandung Barat sejak 2016.',minM:10,minR:70,proj:['Klaster Cibiru Hijau (14 unit)','Griya Asri Lembang (6 unit)'],cic:4.5},dg:'g1',T:6};
@@ -332,6 +359,7 @@ function postHTML(p){
   return `<div class="post" id="p${p.id}">${av(p.n,p.id+(dev?1:0))}<div class="pb">
    <div class="who">${esc(p.n)}${dev?'<span class="ver" style="margin-left:5px">DEVELOPER</span>':''}<span>${p.h} · ${p.time}</span></div>
    <div class="txt">${esc(p.t)}</div>
+   ${p.img!=null?`<div class="pimg">${houseSVG(p.img)}</div>`:''}
    <div>${p.tg.map(t=>`<span class="tag ${t==='Developer'?'g':''}">${esc(t)}</span>`).join('')}</div>
    <div class="acts"><button onclick="toggleRep(${p.id})">💬 ${p.rep.length+(p.rp||0)}</button>
     <button class="rp ${p.rpd?'on':''}" onclick="rt(${p.id})">🔁 ${p.rp}</button>
@@ -411,7 +439,7 @@ function deal(){
   <div class="repbox"><input id="ci" placeholder="Tulis pesan..." onkeydown="if(event.key==='Enter')say()"><button class="btn sm" onclick="say()">Kirim</button></div></div>`;
 }
 function about(){
-  return `<div class="head"><h2>Tentang karsaLOKA</h2></div><div class="pad">
+  return `<div class="head"><h2>Tentang KarsaLoka</h2></div><div class="pad">
   <div class="box"><h4>Ide</h4><p style="font-size:.88rem;color:var(--ink2)">Ruang ngobrol informal untuk calon penghuni, komunitas, dan developer. Obrolan menjadi komitmen awal, lalu developer menilai apakah satu komunitas layak dibangunkan hunian bersama. AI Agent membaca algoritma ketiga pihak dan mendampingi proses deal.</p></div>
   <div class="box" style="border-left:4px solid #2563eb"><h4><span class="btag">BTN</span> Integrasi ekosistem BTN</h4><ul class="clean"><li><b>Pre-Approved KPR BTN</b>: dari brankas terenkripsi, atas persetujuan pengguna</li><li><b>Pelacak Tabungan DP</b> berbasis Tabungan BTN</li><li><b>KPR Kolektif / Koperasi BTN</b> untuk kelompok patungan lahan, mis. Patungan Lahan Lembang</li></ul></div>
   <div class="box"><h4>Pendapatan</h4><ul class="clean"><li>Gratis untuk pengguna dan komunitas</li><li>Langganan dasbor developer</li><li>Komisi deal dan layanan fase hunian bersama</li></ul></div>
@@ -420,7 +448,7 @@ function about(){
 }
 function rightPanel(){
   const dev=S.mode==='dev';
-  return `<div class="brandrow"><svg viewBox="0 0 48 48" width="34" height="34" aria-label="karsaLOKA"><rect width="48" height="48" rx="13" fill="var(--clay)"/><path d="M11 25 24 13l13 12" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 24v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3V24" fill="#fff"/><circle cx="21" cy="30" r="1.9" fill="var(--clay)"/><circle cx="27" cy="30" r="1.9" fill="var(--clay)"/></svg><span>karsa<b>LOKA</b></span><span class="bybtn">by <b>BTN</b></span></div>`+`<div class="box ai"><h4>AI Agent</h4><p>${dev?'Komunitas <b>Cibiru Hijau</b> paling siap: 14 anggota aktif, kesiapan kredit 84%, rentang harga seragam.':'Kamu punya kecocokan <b>'+Math.min(60+S.joined.size*10+S.sel.size*3,97)+'%</b> dengan klaster hijau Bandung Timur.'}</p><div class="meter"><i style="width:${dev?91:Math.min(60+S.joined.size*10+S.sel.size*3,97)}%"></i></div></div>${btnRight(dev)}
+  return `<div class="brandrow"><svg viewBox="0 0 48 48" width="34" height="34" aria-label="KarsaLoka"><rect width="48" height="48" rx="13" fill="var(--clay)"/><path d="M11 25 24 13l13 12" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 24v10a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3V24" fill="#fff"/><circle cx="21" cy="30" r="1.9" fill="var(--clay)"/><circle cx="27" cy="30" r="1.9" fill="var(--clay)"/></svg><span>Karsa<b>Loka</b></span><span class="bybtn">by <b>BTN</b></span></div>`+`<div class="box ai"><h4>AI Agent</h4><p>${dev?'Komunitas <b>Cibiru Hijau</b> paling siap: 14 anggota aktif, kesiapan kredit 84%, rentang harga seragam.':'Kamu punya kecocokan <b>'+Math.min(60+S.joined.size*10+S.sel.size*3,97)+'%</b> dengan klaster hijau Bandung Timur.'}</p><div class="meter"><i style="width:${dev?91:Math.min(60+S.joined.size*10+S.sel.size*3,97)}%"></i></div></div>${btnRight(dev)}
   <div class="box"><h4>Sedang ramai</h4>${['#WFH','#PetFriendly','#PatunganLahan','#TipsKPR','#DekatKRL'].map((t,i)=>`<div class="between" style="padding:6px 0"><span style="font-weight:600;font-size:.9rem">${t}</span><span class="mini">${120-i*18} kiriman</span></div>`).join('')}</div>
   <div class="box"><h4>${dev?'Komunitas teratas':'Komunitas untukmu'}</h4>${S.groups.slice(0,3).map(g=>`<div class="between" style="padding:7px 0"><div style="cursor:pointer" onclick="go('group','${g.id}')"><div style="font-weight:600;font-size:.88rem">${g.n}</div><div class="mini">${g.m} anggota · AI ${g.s}</div></div></div>`).join('')}</div>`;
 }
@@ -439,7 +467,7 @@ function applyPre(){const p=S.prof;p.pre=1;render();setTimeout(()=>{p.pre=2;p.pl
 function linkDP(){if(!$('#dpc')||!$('#dpc').checked){toast('Centang persetujuan dulu');return}S.dp.linked=true;S.dp.saved=75;S.dp.hist=[48,54,60,66,71,75];render()}
 function setor(x){S.dp.saved+=x;S.dp.hist.push(S.dp.saved);render()}
 function dpBody(){const d=S.dp;
-  if(!d.linked)return `<div class="pad"><div class="btnbox" style="margin-top:0"><h4><span class="btag">BTN</span> Pelacak Tabungan DP</h4><p style="font-size:.88rem;color:var(--ink2);margin:6px 0 10px">Hubungkan Tabungan BTN agar progres DP terbaca otomatis dan tampil sebagai sinyal komitmen (hanya persentase, bukan saldo).</p><label style="display:flex;gap:8px;font-size:.82rem;margin-bottom:10px"><input type="checkbox" id="dpc"> Saya menyetujui karsaLOKA membaca saldo Tabungan BTN saya untuk pelacakan DP.</label><button class="btn" onclick="linkDP()">Sambungkan Tabungan BTN</button><div class="note">Simulasi. Pada produk nyata, koneksi lewat kanal resmi BTN dengan persetujuanmu.</div></div></div>`;
+  if(!d.linked)return `<div class="pad"><div class="btnbox" style="margin-top:0"><h4><span class="btag">BTN</span> Pelacak Tabungan DP</h4><p style="font-size:.88rem;color:var(--ink2);margin:6px 0 10px">Hubungkan Tabungan BTN agar progres DP terbaca otomatis dan tampil sebagai sinyal komitmen (hanya persentase, bukan saldo).</p><label style="display:flex;gap:8px;font-size:.82rem;margin-bottom:10px"><input type="checkbox" id="dpc"> Saya menyetujui KarsaLoka membaca saldo Tabungan BTN saya untuk pelacakan DP.</label><button class="btn" onclick="linkDP()">Sambungkan Tabungan BTN</button><div class="note">Simulasi. Pada produk nyata, koneksi lewat kanal resmi BTN dengan persetujuanmu.</div></div></div>`;
   const pct=Math.min(100,Math.round(d.saved/d.target*100)),left=Math.max(0,d.target-d.saved),mo=left?Math.ceil(left/d.monthly):0,W=520,H=130,mx=Math.max(d.target,...d.hist),Y=v=>H-20-(v/mx)*(H-34),pts=d.hist.map((v,i)=>[30+i*(W-40)/Math.max(d.hist.length-1,1),Y(v)]);
   return `<div class="pad"><div class="btnbox" style="margin-top:0"><div class="between"><h4><span class="btag">BTN</span> Tabungan DP</h4><span class="tag">Tersambung ✓</span></div>
   <div style="display:flex;align-items:baseline;gap:8px;margin-top:6px"><span class="big">${pct}%</span><span class="mini">Rp ${d.saved} jt / Rp ${d.target} jt</span></div><div class="meter" style="height:12px"><i style="width:${pct}%;background:#2563eb"></i></div>
@@ -574,7 +602,7 @@ function dash(){
    <div class="cbox"><h4>Peta panas permintaan</h4><div class="mini">Indeks 0–100 per area dan tipe hunian</div>${heat()}</div></div>
   <div class="note">Prototipe: seluruh angka dihitung dari model contoh di halaman ini (regresi logistik sederhana + binomial), bukan data pasar nyata. Pada produk nyata, AI Agent dilatih dari perilaku pengguna, komunitas, dan hasil deal.</div></div>`}
 /* ---------- AI Agent chat ---------- */
-S.ai={open:false,busy:false,msgs:{user:[{w:'bot',t:'Halo! Saya AI Agent karsaLOKA. Saya bisa bantu mencarikan komunitas yang cocok, menjelaskan skor kredit, dan mendampingi proses deal.'}],dev:[{w:'bot',t:'Halo! Saya AI Agent untuk developer. Saya bisa membaca peluang akad, menyaring komunitas siap, dan menyarankan harga cicilan proyek.'}]}};
+S.ai={open:false,busy:false,msgs:{user:[{w:'bot',t:'Halo! Saya AI Agent KarsaLoka. Saya bisa bantu mencarikan komunitas yang cocok, menjelaskan skor kredit, dan mendampingi proses deal.'}],dev:[{w:'bot',t:'Halo! Saya AI Agent untuk developer. Saya bisa membaca peluang akad, menyaring komunitas siap, dan menyarankan harga cicilan proyek.'}]}};
 const AICHIPS={user:['Komunitas mana yang cocok?','Cek kesiapan kredit saya','Skema BTN apa saja?','Apakah data saya aman?'],dev:['Komunitas paling siap?','Cicilan proyek ideal?','Peluang capai target unit','Anggota Pre-Approved BTN?']};
 function positionAI(){const a=$('#aip'),f=$('#fab'),r=$('#right').getBoundingClientRect();
   if(innerWidth>=1021&&r.width>0){a.style.cssText=`right:${innerWidth-r.right+12}px;width:${r.width-24}px;top:64px;bottom:12px;height:auto;max-height:none`;f.style.right=(innerWidth-r.right+18)+'px';f.style.bottom='18px'}
@@ -593,7 +621,7 @@ function aiAct(k){const [t,a,b]=k.split(':');
   if(window.innerWidth<=700)aiToggle(false)}
 function aiReply(q){const l=q.toLowerCase(),G=S.groups;
   if(S.mode==='user'){
-    if(/btn|pre-?approved|koperasi|kolektif|skema/.test(l))return {t:'Tiga skema BTN di karsaLOKA:\n• Pre-Approved KPR BTN: ajukan dari Paspor Hunian setelah brankas lengkap\n• Pelacak Tabungan DP: hubungkan Tabungan BTN untuk memantau progres DP\n• KPR Kolektif / Koperasi BTN: untuk kelompok patungan lahan seperti Patungan Lahan Lembang\nSemuanya simulasi di prototipe ini.',a:[['Pre-Approved','t:pass:'],['Tabungan DP','t:dp:'],['KPR Kolektif','g:g2:']]};
+    if(/btn|pre-?approved|koperasi|kolektif|skema/.test(l))return {t:'Tiga skema BTN di KarsaLoka:\n• Pre-Approved KPR BTN: ajukan dari Paspor Hunian setelah brankas lengkap\n• Pelacak Tabungan DP: hubungkan Tabungan BTN untuk memantau progres DP\n• KPR Kolektif / Koperasi BTN: untuk kelompok patungan lahan seperti Patungan Lahan Lembang\nSemuanya simulasi di prototipe ini.',a:[['Pre-Approved','t:pass:'],['Tabungan DP','t:dp:'],['KPR Kolektif','g:g2:']]};
     if(/cocok|komunitas|grup|rekomendasi|gabung/.test(l)){const c=[...G].sort((a,b)=>b.s-a.s).filter(g=>!S.joined.has(g.id)).slice(0,2);
       if(!c.length)return {t:'Kamu sudah bergabung ke semua komunitas yang ada. Aktiflah berdiskusi supaya developer melihat minatmu.'};
       return {t:'Berdasarkan tag dan target cicilanmu, ini yang paling cocok:\n'+c.map(g=>`• ${g.n} (${g.c}), kecocokan ${g.s}%, cicilan ${g.b}`).join('\n'),a:[['Buka '+c[0].n,'g:'+c[0].id+':'],['Gabung '+c[0].n,'j:'+c[0].id+':']]}}
